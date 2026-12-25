@@ -1,0 +1,16 @@
+ceramic {'n': 88, 'k': 2, 'cluster_sizes': [44, 44], 'distinct_sizes': [44], 'caps': [88], 'author': 0.40331103472824237, 'numerical_assignment': 0.4033110565505922, 'cert': 0.4033110565505922, 'cert_num': 866103899, 'cert_den': 2147483648, 'prices': [0], 'secs': 0.00780918999998903, 'author_secs': 2.6863966620001065, 'combined_cert': 0.4006861102322794}
+ceramic exit=0
+wine {'n': 178, 'k': 3, 'cluster_sizes': [61, 53, 64], 'distinct_sizes': [53, 61, 64], 'caps': [53, 61, 64], 'author': 0.45433303875661624, 'numerical_assignment': 0.4460121712957819, 'cert': 0.4460121712957819, 'cert_num': 1436705767, 'cert_den': 3221225472, 'prices': [0, -1606976, -2020814], 'secs': 0.03445425600011731, 'author_secs': 2.7058493049999015, 'combined_cert': 0.4460121712957819}
+wine exit=0
+wdbc {'n': 382, 'k': 2, 'cluster_sizes': [336, 46], 'distinct_sizes': [46, 336], 'caps': [46, 336], 'author': 0.49413889549177203, 'numerical_assignment': 0.4676443808712065, 'cert': 0.4676443808712065, 'cert_num': 1004258661, 'cert_den': 2147483648, 'prices': [10799105, 0], 'secs': 0.13743466699997953, 'author_secs': 2.5932313299999805, 'combined_cert': 0.4676443808712065}
+wdbc exit=0
+customers {'n': 378, 'k': 2, 'cluster_sizes': [208, 170], 'distinct_sizes': [170, 208], 'caps': [170, 208], 'author': 0.5794003481285096, 'numerical_assignment': 0.562765440903604, 'cert': 0.5627654758282006, 'cert_num': 1208529657, 'cert_den': 2147483648, 'prices': [874608, 0], 'secs': 0.13490769800000635, 'author_secs': 2.969415053000148, 'combined_cert': 0.5627654758282006}
+customers exit=0
+heart {'n': 231, 'k': 2, 'cluster_sizes': [148, 83], 'distinct_sizes': [83, 148], 'caps': [83, 148], 'author': 0.2901641719336051, 'numerical_assignment': 0.2777158683165908, 'cert': 0.2777158683165908, 'cert_num': 596390286, 'cert_den': 2147483648, 'prices': [1932786, 0], 'secs': 0.045662175999950705, 'author_secs': 3.290006491999975, 'combined_cert': 0.2777158683165908}
+heart exit=0
+dermatology {'n': 366, 'k': 6, 'cluster_sizes': [29, 109, 72, 52, 21, 83], 'distinct_sizes': [21, 29, 52, 72, 83, 109], 'caps': [21, 29, 52, 72, 83, 109], 'author': 0.7504012034342297, 'numerical_assignment': 0.6628047626776, 'cert': 0.6628047626776, 'cert_num': 4270087169, 'cert_den': 6442450944, 'prices': [0, -12758742, -26879704, -31527323, -32966423, -34926647], 'secs': 0.1896853790001387, 'author_secs': 2.7486575790001098, 'combined_cert': 0.6628047626776}
+dermatology exit=0
+rna {'n': 801, 'k': 5, 'cluster_sizes': [301, 145, 136, 142, 77], 'distinct_sizes': [77, 136, 142, 145, 301], 'caps': [77, 136, 142, 145, 301], 'author': 0.35820547911063044, 'numerical_assignment': 0.3209281127899885, 'cert': 0.3209281127899885, 'cert_num': 1722969686, 'cert_den': 5368709120, 'prices': [0, -3204950, -3370692, -3427884, -4546529], 'secs': 0.6845197239999834, 'author_secs': 2.65359689800016, 'combined_cert': 0.3209281127899885}
+rna exit=0
+PAMSIL profile unavailable
+optdigits exit=1

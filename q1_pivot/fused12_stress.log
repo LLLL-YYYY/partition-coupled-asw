@@ -1,0 +1,1 @@
+STRESS {'configs': 271, 'whole_oracle_configs': 196, 'partitions': 89334, 'rows': 3271, 'edges': 16869, 'bands': 57973, 'violations': 0}

@@ -1,0 +1,26 @@
+{
+  "view": "14x6x6",
+  "rows": [
+    {
+      "q": 1,
+      "source_rows": 128,
+      "sample_edges": 64,
+      "bands_checked": 15488,
+      "active_edges": 21216,
+      "integer_weight_aggregate": 4460890113402,
+      "upper_num": 36443598812403,
+      "all_valid": true
+    },
+    {
+      "q": 2,
+      "source_rows": 128,
+      "sample_edges": 64,
+      "bands_checked": 15488,
+      "active_edges": 21517,
+      "integer_weight_aggregate": 4973259881828,
+      "upper_num": 36187190828502,
+      "all_valid": true
+    }
+  ],
+  "seconds": 7.923687472000097
+}

@@ -1,0 +1,277 @@
+{
+  "name": "wine",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 2,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124090718999,
+      "cert": 77726105075,
+      "strict_margin": 46364613924,
+      "den": 191126044672
+    },
+    {
+      "k": 2,
+      "q": 22,
+      "scope": "fixed",
+      "reference_lower": 97589932675,
+      "cert": 77726105087,
+      "strict_margin": 19863827588,
+      "den": 191126044672
+    },
+    {
+      "k": 3,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124090047254,
+      "cert": 85179068378,
+      "strict_margin": 38910978876,
+      "den": 191126044672
+    },
+    {
+      "k": 3,
+      "q": 14,
+      "scope": "fixed",
+      "reference_lower": 102815504698,
+      "cert": 84996809616,
+      "strict_margin": 17818695082,
+      "den": 191126044672
+    },
+    {
+      "k": 4,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 89618153977,
+      "strict_margin": 34454072787,
+      "den": 191126044672
+    },
+    {
+      "k": 4,
+      "q": 11,
+      "scope": "fixed",
+      "reference_lower": 105519705607,
+      "cert": 89244417965,
+      "strict_margin": 16275287642,
+      "den": 191126044672
+    },
+    {
+      "k": 5,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 92457501045,
+      "strict_margin": 31614725719,
+      "den": 191126044672
+    },
+    {
+      "k": 5,
+      "q": 8,
+      "scope": "fixed",
+      "reference_lower": 109045439689,
+      "cert": 92247130393,
+      "strict_margin": 16798309296,
+      "den": 191126044672
+    },
+    {
+      "k": 6,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 94647269116,
+      "strict_margin": 29424957648,
+      "den": 191126044672
+    },
+    {
+      "k": 6,
+      "q": 7,
+      "scope": "fixed",
+      "reference_lower": 110565469889,
+      "cert": 94543090393,
+      "strict_margin": 16022379496,
+      "den": 191126044672
+    },
+    {
+      "k": 7,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 96511405457,
+      "strict_margin": 27560821307,
+      "den": 191126044672
+    },
+    {
+      "k": 7,
+      "q": 6,
+      "scope": "fixed",
+      "reference_lower": 112319494101,
+      "cert": 96455655477,
+      "strict_margin": 15863838624,
+      "den": 191126044672
+    },
+    {
+      "k": 8,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 98132150158,
+      "strict_margin": 25940076606,
+      "den": 191126044672
+    },
+    {
+      "k": 8,
+      "q": 5,
+      "scope": "fixed",
+      "reference_lower": 114439531358,
+      "cert": 98088067757,
+      "strict_margin": 16351463601,
+      "den": 191126044672
+    },
+    {
+      "k": 9,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 99556022838,
+      "strict_margin": 24516203926,
+      "den": 191126044672
+    },
+    {
+      "k": 9,
+      "q": 4,
+      "scope": "fixed",
+      "reference_lower": 116916927032,
+      "cert": 99520496170,
+      "strict_margin": 17396430862,
+      "den": 191126044672
+    },
+    {
+      "k": 10,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 100810197980,
+      "strict_margin": 23262028784,
+      "den": 191126044672
+    },
+    {
+      "k": 10,
+      "q": 4,
+      "scope": "fixed",
+      "reference_lower": 116916927032,
+      "cert": 100791178606,
+      "strict_margin": 16125748426,
+      "den": 191126044672
+    },
+    {
+      "k": 11,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 101951071522,
+      "strict_margin": 22121155242,
+      "den": 191126044672
+    },
+    {
+      "k": 11,
+      "q": 4,
+      "scope": "fixed",
+      "reference_lower": 116916927032,
+      "cert": 101934979975,
+      "strict_margin": 14981947057,
+      "den": 191126044672
+    },
+    {
+      "k": 12,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 103005440049,
+      "strict_margin": 21066786715,
+      "den": 191126044672
+    },
+    {
+      "k": 12,
+      "q": 3,
+      "scope": "fixed",
+      "reference_lower": 119947811993,
+      "cert": 102995495468,
+      "strict_margin": 16952316525,
+      "den": 191126044672
+    },
+    {
+      "k": 13,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 103989972594,
+      "strict_margin": 20082254170,
+      "den": 191126044672
+    },
+    {
+      "k": 13,
+      "q": 3,
+      "scope": "fixed",
+      "reference_lower": 119947811993,
+      "cert": 103983328265,
+      "strict_margin": 15964483728,
+      "den": 191126044672
+    },
+    {
+      "k": 14,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 104885126923,
+      "strict_margin": 19187099841,
+      "den": 191126044672
+    },
+    {
+      "k": 14,
+      "q": 3,
+      "scope": "fixed",
+      "reference_lower": 119947811993,
+      "cert": 104883307708,
+      "strict_margin": 15064504285,
+      "den": 191126044672
+    },
+    {
+      "k": 15,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 105715175084,
+      "strict_margin": 18357051680,
+      "den": 191126044672
+    },
+    {
+      "k": 15,
+      "q": 2,
+      "scope": "fixed",
+      "reference_lower": 124072226764,
+      "cert": 105713588199,
+      "strict_margin": 18358638565,
+      "den": 191126044672
+    },
+    {
+      "k": null,
+      "q": 1,
+      "scope": "unpriced_pair",
+      "reference_lower": 124090718999,
+      "cert": 121918822001,
+      "strict_margin": 2171896998,
+      "den": 191126044672
+    },
+    {
+      "k": null,
+      "q": 53,
+      "scope": "unpriced_pair",
+      "reference_lower": 85923627781,
+      "cert": 85748615652,
+      "strict_margin": 175012129,
+      "den": 191126044672
+    }
+  ],
+  "secs": 0.06150313000000551
+}

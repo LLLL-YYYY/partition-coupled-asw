@@ -1,0 +1,88 @@
+{
+  "seeds": {
+    "url": "https://archive.ics.uci.edu/static/public/236/seeds.zip",
+    "sha256": "5033bd71b24592fa70d9b3cc5be02332dc6d03d0b27e6655e6d553f39afab323",
+    "n": 210,
+    "d": 7,
+    "k": 3,
+    "ref": "https://doi.org/10.24432/C5H30K",
+    "files": [
+      "seeds_dataset.txt"
+    ]
+  },
+  "glass": {
+    "url": "https://archive.ics.uci.edu/static/public/42/glass+identification.zip",
+    "sha256": "499c07a17115bf63100bb19cc1fdefad7f464bf5dc2b168930fa2071fd6b6e65",
+    "n": 214,
+    "d": 9,
+    "k": 6,
+    "ref": "https://archive.ics.uci.edu/dataset/42/glass+identification",
+    "files": [
+      "Index",
+      "glass.data",
+      "glass.names",
+      "glass.tag"
+    ]
+  },
+  "ionosphere": {
+    "url": "https://archive.ics.uci.edu/static/public/52/ionosphere.zip",
+    "sha256": "4d218ece62756c99659011a13052d06464f13cb2b3d0410ce2aef16de1403860",
+    "n": 351,
+    "d": 34,
+    "k": 2,
+    "ref": "https://doi.org/10.24432/C5W01B",
+    "files": [
+      "Index",
+      "ionosphere.data",
+      "ionosphere.names"
+    ]
+  },
+  "libras": {
+    "url": "https://archive.ics.uci.edu/static/public/181/libras+movement.zip",
+    "sha256": "486f22f63919002a991be4042d7c7489a56cbd5f40f2930a24f80744c93e7105",
+    "n": 360,
+    "d": 90,
+    "k": 15,
+    "ref": "https://doi.org/10.24432/C5GC82",
+    "files": [
+      "movement_libras.data",
+      "movement_libras.names",
+      "movement_libras_1.data",
+      "movement_libras_10.data",
+      "movement_libras_5.data",
+      "movement_libras_8.data",
+      "movement_libras_9.data"
+    ]
+  },
+  "segment": {
+    "url": "https://archive.ics.uci.edu/static/public/147/statlog+image+segmentation.zip",
+    "sha256": "41bc174b5a27df2c8644b634cfe52a41d89745432a5a44c9a35848455ce874d7",
+    "n": 2310,
+    "d": 19,
+    "k": 7,
+    "ref": "https://doi.org/10.24432/C5P01G",
+    "files": [
+      "segment.dat",
+      "segment.doc",
+      "Index"
+    ]
+  },
+  "multiple": {
+    "url": "https://archive.ics.uci.edu/static/public/72/multiple+features.zip",
+    "sha256": "898a50a7637f1ed5a8cee2493aaa0e7f4d52795c412f59b0969ec7c3046ee7bd",
+    "n": 2000,
+    "d": 649,
+    "k": 10,
+    "ref": "https://doi.org/10.24432/C5HC70",
+    "files": [
+      "mfeat-fac",
+      "mfeat-fou",
+      "mfeat-kar",
+      "mfeat-mor",
+      "mfeat-pix",
+      "mfeat-zer",
+      "mfeat.info",
+      "mfeat.tar"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "ASW_Phase06_ALOI_125_Witness.zip",
+    "files": 15,
+    "bytes": 95300736,
+    "sha256": "bfde2cbc297f1cbb01f1e16392fd3ff542d565c13920eefe5be3013a61201b94"
+  },
+  {
+    "name": "ASW_Phase06_ALOI_504_Witness.zip",
+    "files": 15,
+    "bytes": 95677524,
+    "sha256": "ad327bfe8a3f0a1b89b63ee67129f8293867c0bd4a1fc2f042050f73b421d48b"
+  },
+  {
+    "name": "ASW_Phase06_Public_Panels_Witness.zip",
+    "files": 89,
+    "bytes": 53672852,
+    "sha256": "a60c26281baa17b7a50fb6dccfe7a54b55e900decd49bd5ff86e52751d9861e7"
+  }
+]

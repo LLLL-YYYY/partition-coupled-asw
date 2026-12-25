@@ -1,0 +1,8 @@
+{'name': 'ceramic', 'bands': 88, 'certificate': 38108988701, 'independent_upper': 38108569736, 'same': True, 'den': 94489280512, 'secs': 0.013798753999935798}
+{'name': 'wine', 'bands': 2761, 'certificate': 85024838390, 'independent_upper': 85024767974, 'same': True, 'den': 191126044672, 'secs': 0.04635489899987988}
+{'name': 'wdbc', 'bands': 54549, 'certificate': 173221024616, 'independent_upper': 173220892231, 'same': True, 'den': 410169376768, 'secs': 0.3287944400001379}
+{'name': 'customers', 'bands': 9174, 'certificate': 227387497241, 'independent_upper': 227387386270, 'same': True, 'den': 405874409472, 'secs': 0.1441845890001332}
+{'name': 'heart', 'bands': 8434, 'certificate': 65979907131, 'independent_upper': 65979879307, 'same': True, 'den': 248034361344, 'secs': 0.07048518800002057}
+{'name': 'dermatology', 'bands': 51355, 'certificate': 240929961814, 'independent_upper': 240929961814, 'same': True, 'den': 392989507584, 'secs': 0.2376790200000869}
+{'name': 'rna', 'bands': 69539, 'certificate': 250166541696, 'independent_upper': 250166484794, 'same': True, 'den': 860067201024, 'secs': 24.92675016399994}
+{'name': 'optdigits', 'bands': 438851, 'certificate': 895089216799, 'independent_upper': 895089166254, 'same': True, 'den': 2465311227904, 'secs': 5.3967997259999265}

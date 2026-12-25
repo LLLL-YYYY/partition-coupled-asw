@@ -1,0 +1,25 @@
+{
+  "name": "seeds",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 3,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 189026235340,
+      "cert": 133394580929,
+      "strict_margin": 55631654411,
+      "den": 225485783040
+    },
+    {
+      "k": 3,
+      "q": 17,
+      "scope": "fixed",
+      "reference_lower": 160196422755,
+      "cert": 133225523863,
+      "strict_margin": 26970898892,
+      "den": 225485783040
+    }
+  ],
+  "secs": 0.05214913000008892
+}

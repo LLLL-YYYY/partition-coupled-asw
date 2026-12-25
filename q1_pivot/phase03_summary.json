@@ -1,0 +1,137 @@
+{
+  "independent_relative": {
+    "n": 6,
+    "mean": 0.24159713318557008,
+    "ci95": [
+      0.19327258353566015,
+      0.29205786384119764
+    ],
+    "sign_test_p_two_sided": 0.03125
+  },
+  "independent_feasible_gap": {
+    "n": 6,
+    "mean": 0.4628680220820757,
+    "ci95": [
+      0.3901882095105451,
+      0.5483738158383193
+    ],
+    "sign_test_p_two_sided": 0.03125
+  },
+  "original_relative": {
+    "n": 8,
+    "mean": 0.0996094685292509,
+    "ci95": [
+      0.05593497444281264,
+      0.1466560463441563
+    ],
+    "sign_test_p_two_sided": 0.0078125
+  },
+  "unrestricted_relative": {
+    "n": 8,
+    "mean": 0.013995152941766663,
+    "ci95": [
+      0.010568336932110407,
+      0.016906827982561455
+    ],
+    "sign_test_p_two_sided": 0.0078125
+  },
+  "sweep_relative": {
+    "n": 8,
+    "mean": 0.22359440651228407,
+    "ci95": [
+      0.18269746957033117,
+      0.27158937384461423
+    ],
+    "sign_test_p_two_sided": 0.0078125
+  },
+  "original": [
+    {
+      "name": "ceramic",
+      "k": 2,
+      "q": 44,
+      "author": 0.40331103472824237,
+      "strongest_independent": 0.40331103472824237,
+      "new": 0.4006861102322794,
+      "unrestricted_author": 0.6205462386943069,
+      "unrestricted_new": 0.6089467337482016,
+      "lb": 0.3582710043134949
+    },
+    {
+      "name": "wine",
+      "k": 3,
+      "q": 53,
+      "author": 0.44956525176933637,
+      "strongest_independent": 0.4491826486140981,
+      "new": 0.4405668492983566,
+      "unrestricted_author": 0.6492611711765902,
+      "unrestricted_new": 0.6378974786520089,
+      "lb": 0.31547050893812734
+    },
+    {
+      "name": "wdbc",
+      "k": 2,
+      "q": 46,
+      "author": 0.45498730419873185,
+      "strongest_independent": 0.4549873041987319,
+      "new": 0.40581719028758595,
+      "unrestricted_author": 0.6208918944409422,
+      "unrestricted_new": 0.6104369710433585,
+      "lb": 0.3477146213857295
+    },
+    {
+      "name": "customers",
+      "k": 2,
+      "q": 170,
+      "author": 0.57411075317169,
+      "strongest_independent": 0.57411075317169,
+      "new": 0.5013629559516197,
+      "unrestricted_author": 0.9508482863980949,
+      "unrestricted_new": 0.9466475755045259,
+      "lb": 0.39994189645346107
+    },
+    {
+      "name": "heart",
+      "k": 2,
+      "q": 83,
+      "author": 0.27902991719053194,
+      "strongest_independent": 0.27902991719053194,
+      "new": 0.26091731971863547,
+      "unrestricted_author": 0.6003930865824886,
+      "unrestricted_new": 0.5893818638388277,
+      "lb": 0.16138896963877009
+    },
+    {
+      "name": "dermatology",
+      "k": 6,
+      "q": 21,
+      "author": 0.7036068295634584,
+      "strongest_independent": 0.7036068295634584,
+      "new": 0.608002797667385,
+      "unrestricted_author": 0.83590498779012,
+      "unrestricted_new": 0.8276536405300263,
+      "lb": 0.4546216411207406
+    },
+    {
+      "name": "rna",
+      "k": 5,
+      "q": 77,
+      "author": 0.32268769148556414,
+      "strongest_independent": 0.32254504566011954,
+      "new": 0.2869075190720059,
+      "unrestricted_author": 0.41947765108572166,
+      "unrestricted_new": 0.4137531454290046,
+      "lb": 0.22498890206005215
+    },
+    {
+      "name": "optdigits",
+      "k": 10,
+      "q": 50,
+      "author": 0.4628132970311827,
+      "strongest_independent": 0.4628132970311827,
+      "new": 0.35919083380472977,
+      "unrestricted_author": 0.619718300666876,
+      "unrestricted_new": 0.6118776387488793,
+      "lb": null
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "ceramic",
+    "author": 0.40331103472824237,
+    "upper": 0.40331547128417616,
+    "strict_vs_original": false,
+    "strict_margin": -4.4390538030050015e-06,
+    "ratio": 2.73099805655956
+  },
+  {
+    "name": "wine",
+    "author": 0.44956525176933637,
+    "upper": 0.44486264829011113,
+    "strict_vs_original": true,
+    "strict_margin": 0.00470260027900673,
+    "ratio": 2.171993560532158
+  },
+  {
+    "name": "wdbc",
+    "author": 0.45498730419873185,
+    "upper": 0.4223158393269746,
+    "strict_vs_original": true,
+    "strict_margin": 0.032671456105753546,
+    "ratio": 2.648327044910749
+  },
+  {
+    "name": "customers",
+    "author": 0.57411075317169,
+    "upper": 0.5602410300684078,
+    "strict_vs_original": true,
+    "strict_margin": 0.013869688493845166,
+    "ratio": 1.640898246762086
+  },
+  {
+    "name": "heart",
+    "author": 0.27902991719053194,
+    "upper": 0.2660111557668099,
+    "strict_vs_original": true,
+    "strict_margin": 0.013018752012837243,
+    "ratio": 2.575228587647422
+  },
+  {
+    "name": "dermatology",
+    "author": 0.7036068295634584,
+    "upper": 0.6130697058432334,
+    "strict_vs_original": true,
+    "strict_margin": 0.09053708557192175,
+    "ratio": 2.639084835601473
+  },
+  {
+    "name": "rna",
+    "author": 0.32268769148556414,
+    "upper": 0.29086859887012384,
+    "strict_vs_original": true,
+    "strict_margin": 0.0318190919737635,
+    "ratio": 0.9032892496690638
+  },
+  {
+    "name": "optdigits",
+    "author": 0.4628132970311827,
+    "upper": 0.3630735165068802,
+    "strict_vs_original": true,
+    "strict_margin": 0.09973977445559869,
+    "ratio": 0.5005228569154878
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "libras",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 15,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 309503607319,
+      "cert": 205583469635,
+      "strict_margin": 103920137684,
+      "den": 386547056640
+    },
+    {
+      "k": 15,
+      "q": 6,
+      "scope": "fixed",
+      "reference_lower": 264500087052,
+      "cert": 205557344171,
+      "strict_margin": 58942742881,
+      "den": 386547056640
+    }
+  ],
+  "secs": 0.1538960479999787
+}

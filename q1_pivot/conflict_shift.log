@@ -1,0 +1,16 @@
+ceramic {'k': 2, 'q': 44, 'dual': np.float64(0.40331103472821894), 'shift_pair': np.float64(0.401979989807224), 'shift_triangle': np.float64(0.4018464455158897), 'greedy': np.float64(0.4019298406614876), 'lambda_': 3110.776271214368, 'raw_pairs': 606, 'pairs': 606, 'triangles': 15, 'positive': 621, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.5277240949999396}
+ceramic exit=0
+wine {'k': 3, 'q': 53, 'dual': np.float64(0.44292949314337066), 'shift_pair': np.float64(0.4422517717941365), 'shift_triangle': np.float64(0.4418347926117298), 'greedy': np.float64(0.4419050158364208), 'lambda_': 5.155556054058554, 'raw_pairs': 1975, 'pairs': 1975, 'triangles': 224, 'positive': 2199, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.6187660819998655}
+wine exit=0
+wdbc {'k': 2, 'q': 46, 'dual': np.float64(0.4213143032581544), 'shift_pair': np.float64(0.4206861118546144), 'shift_triangle': np.float64(0.42068577413834113), 'greedy': np.float64(0.4207723875281562), 'lambda_': 6.03561286233993, 'raw_pairs': 11803, 'pairs': 11803, 'triangles': 18, 'positive': 11821, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.8624263589999828}
+wdbc exit=0
+customers {'k': 2, 'q': 170, 'dual': np.float64(0.5578149244544892), 'shift_pair': np.float64(0.5575713674250434), 'shift_triangle': np.float64(0.5575617804731104), 'greedy': np.float64(0.5575798989949345), 'lambda_': 37.82037635361654, 'raw_pairs': 7603, 'pairs': 7603, 'triangles': 12, 'positive': 7615, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.7122925569999552}
+customers exit=0
+heart {'k': 2, 'q': 83, 'dual': np.float64(0.263774311946356), 'shift_pair': np.float64(0.26323747718611656), 'shift_triangle': np.float64(0.2631569048778828), 'greedy': np.float64(0.2631961196826761), 'lambda_': 6.497612704675356, 'raw_pairs': 6591, 'pairs': 6591, 'triangles': 84, 'positive': 6650, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.666854548999936}
+heart exit=0
+dermatology {'k': 6, 'q': 21, 'dual': np.float64(0.6101872755686758), 'shift_pair': np.float64(0.6097893076375038), 'shift_triangle': np.float64(0.6092925088888723), 'greedy': np.float64(0.6093519131173126), 'lambda_': 8.264978737705619, 'raw_pairs': 4317, 'pairs': 4317, 'triangles': 560, 'positive': 4877, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 0.8060480280000775}
+dermatology exit=0
+rna {'k': 5, 'q': 77, 'dual': np.float64(0.2890993397847691), 'shift_pair': np.float64(0.2888670320426771), 'shift_triangle': np.float64(0.2888659237683303), 'greedy': np.float64(0.28888399224909866), 'lambda_': 12.086834985212466, 'raw_pairs': 71823, 'pairs': 71823, 'triangles': 64, 'positive': 71887, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 3.371730680000155}
+rna exit=0
+optdigits {'k': 10, 'q': 50, 'dual': np.float64(0.36010022531300767), 'shift_pair': np.float64(0.3600560557804548), 'shift_triangle': np.float64(0.3600143796938984), 'greedy': np.float64(0.3600201215024722), 'lambda_': 17.068373751641335, 'raw_pairs': 294516, 'pairs': 100000, 'triangles': 925, 'positive': 100925, 'lp_ok': 1, 'lp_pair_ok': 1, 'secs': 4.947064473999944}
+optdigits exit=0

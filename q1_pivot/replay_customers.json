@@ -1,0 +1,17 @@
+{
+  "name": "customers",
+  "n": 378,
+  "k": 2,
+  "q": 170,
+  "profiles": 20,
+  "ub": 226344313221,
+  "cert_ub": 226344313221,
+  "den": 405874409472,
+  "ub_value": 0.5576708162395608,
+  "same": true,
+  "D_sha": "b1fe295668e8e7f5080280abe1ab47caf9346913c4b403232eb15fdfaa6eccaa",
+  "secs": 0.27564038999992135,
+  "k2_replay_ub": 226344313221,
+  "k2_replay_value": 0.5576708162395608,
+  "k2_replay_profiles": 20
+}

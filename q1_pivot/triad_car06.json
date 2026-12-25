@@ -1,0 +1,32 @@
+[
+  {
+    "name": "car",
+    "q": 1,
+    "n": 1728,
+    "groups": 1728,
+    "positive": 1728,
+    "selected": 332,
+    "reference_lower": 0.7664073873311281,
+    "upper": 0.7608271681496667,
+    "rel": 0.007281009126090952,
+    "loss": 10353866208,
+    "strict": true,
+    "selected_replay": 332,
+    "D_sha": "5a44c0a16d54b5c53849563b5c3eaaa9d0b8c0a50495d0ef289893baff95d227"
+  },
+  {
+    "name": "car",
+    "q": 2,
+    "n": 1728,
+    "groups": 1728,
+    "positive": 1728,
+    "selected": 332,
+    "reference_lower": 0.7664073873311281,
+    "upper": 0.7608271681496667,
+    "rel": 0.007281009126090952,
+    "loss": 10353866208,
+    "strict": true,
+    "selected_replay": 332,
+    "D_sha": "5a44c0a16d54b5c53849563b5c3eaaa9d0b8c0a50495d0ef289893baff95d227"
+  }
+]

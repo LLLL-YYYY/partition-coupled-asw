@@ -1,0 +1,6 @@
+{
+  "ratio_checks": 200000,
+  "partitions": 5520,
+  "cases": 100,
+  "bad": []
+}

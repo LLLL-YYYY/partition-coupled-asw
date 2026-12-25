@@ -1,0 +1,32 @@
+{
+  "tictactoe": {
+    "url": "https://archive.ics.uci.edu/static/public/101/tic+tac+toe+endgame.zip",
+    "doi": "https://doi.org/10.24432/C5688J",
+    "n": 958,
+    "d": 9,
+    "metric": "hamming",
+    "archive_sha256": "c615fcd01bc23ab99daa36bbc30d897d53f7d3e151257880cada888c5451a586",
+    "D_sha": "c0329a5e2094be0f93799104230df0a39e91d5ae8d00c7be63ea918d11c2c4de",
+    "files": [
+      "Index",
+      "tic-tac-toe.data",
+      "tic-tac-toe.names"
+    ],
+    "missing": "none"
+  },
+  "votes": {
+    "url": "https://archive.ics.uci.edu/static/public/105/congressional+voting+records.zip",
+    "doi": "https://doi.org/10.24432/C5C01P",
+    "n": 435,
+    "d": 16,
+    "metric": "hamming",
+    "archive_sha256": "ffec9d9328f28f151d95d2f8d36fd94ed8d2b0cdd0c9bd284bd8e65031a5e6a6",
+    "D_sha": "c79bc80c2cf44b1a7d30c5159fca4d43027a67aef6909e24a209b0e091ba4988",
+    "files": [
+      "Index",
+      "house-votes-84.data",
+      "house-votes-84.names"
+    ],
+    "missing": "literal third category"
+  }
+}

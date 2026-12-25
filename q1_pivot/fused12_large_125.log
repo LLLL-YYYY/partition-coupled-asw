@@ -1,0 +1,12 @@
+5x5x5 blocks 1 of 625 elapsed 0.6
+5x5x5 blocks 65 of 625 elapsed 18.8
+5x5x5 blocks 129 of 625 elapsed 36.3
+5x5x5 blocks 193 of 625 elapsed 54.1
+5x5x5 blocks 257 of 625 elapsed 71.7
+5x5x5 blocks 321 of 625 elapsed 88.7
+5x5x5 blocks 385 of 625 elapsed 106.5
+5x5x5 blocks 449 of 625 elapsed 124.7
+5x5x5 blocks 513 of 625 elapsed 142.7
+5x5x5 blocks 577 of 625 elapsed 160.0
+5x5x5 full greedy exact 37061300168105 ratio sampled 1.872396402712653
+COMPLETE {'view': '5x5x5', 'n': 40000, 'd': 125, 'q': 2, 'source_X_sha': 'abf897b895f53323c43263532e646098b1906ddd923d542a4cc07d2a97c0a3ce', 'source_blocks': 625, 'all_hashes_match': True, 'edges': 328050, 'edge_hash': 'd571729aa23f6360a0de09f04e2f25640dcd544e1fb899a95d2ece2666847aa8', 'prior_greedy_num': 37061300168105, 'new_greedy_num': 37061300168105, 'greedy_exact_match': True, 'prior_fractional_num': 36883331232429, 'new_fractional_num': 36883331232429, 'den': 42949672960000, 'ref_lower_num': 39227919161327, 'strict_rel': 0.059768348131231525, 'active_replays': 21152, 'fractional_LP_status': 0, 'fractional_valid': True, 'max_capacity': 2, 'sampled_speedup': 1.872396402712653, 'sampled_median_speedup': 1.8807693915858392, 'distance_sec': 53.45967295399737, 'source_hash_sec': 4.2997512550018655, 'fused_profile_neighbor_sec': 105.0186400489988, 'edge_and_greedy_sec': 0.724161261000063, 'LP_sec': 5.13060616000007, 'replay_sec': 6.431333964000032, 'construction_accounted_sec': 168.63283167899817, 'extra_split_benchmark_sec': 10.018988850000142, 'peak_rss_kib': 754712}

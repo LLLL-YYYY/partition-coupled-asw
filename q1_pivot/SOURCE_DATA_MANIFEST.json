@@ -1,0 +1,13 @@
+{
+ "archive_base":"https://archive.ics.uci.edu/static/public/",
+ "datasets":{
+ "ceramic":{"path":"583/chemical+composition+of+ceramic+samples.zip","sha256":"4a06043102d23b1d10abc82d214960ba2c8c3a3dcf32f21539ae61debd4c5d6f"},
+ "heart":{"path":"145/statlog+heart.zip","sha256":"04e44018af4f4b32008029fbfb1079e112d3b372bb032dd1ae361c74d7528b2c"},
+ "dermatology":{"path":"33/dermatology.zip","sha256":"c86e681b3bd02d838b3602d88700b007952bb57eb80162c7ed8966d426f5c6c8"},
+ "customers":{"path":"292/wholesale+customers.zip","sha256":"647e6a61683ed23f48c7b04e1e2be78835eca8758b32267603fc42a1479dbfb8"},
+ "wine":{"path":"109/wine.zip","sha256":"2bae62c4481220623579d4c4fb36b55652b6b75e06e49fa1981b8198362dfdab"},
+ "wdbc":{"path":"17/breast+cancer+wisconsin+diagnostic.zip","sha256":"bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af"},
+ "optdigits":{"path":"80/optical+recognition+of+handwritten+digits.zip","sha256":"0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0"},
+ "rna":{"path":"401/gene+expression+cancer+rna+seq.zip","sha256":"06bbb28393ed85b4365f461f20ad75996f2579af4a047945c038ec27386e3bfb"}
+ }
+}

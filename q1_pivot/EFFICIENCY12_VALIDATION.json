@@ -1,0 +1,26 @@
+{
+  "unchanged_prior_code_count": 92,
+  "unchanged_prior_table_files": 21,
+  "reference_count": 46,
+  "abstract_words": 193,
+  "main_pages": 35,
+  "supplement_pages": 10,
+  "paired_configurations": 28,
+  "all_fused_faster": true,
+  "median_speedup": 5.36701524542462,
+  "ratio_vs_numerical_reference": 3.3492022532066246,
+  "stress_configurations": 271,
+  "exact_quotient_oracle_configurations": 196,
+  "candidate_degree_configurations": 70,
+  "large_source_blocks": 1250,
+  "large_row_numerators": 160000,
+  "large_active_replays": 42669,
+  "large_integer_results_preserved": true,
+  "main_sha256": "eecac7382b2bcc8975ccadc556583371332f5ba774ef8b6572913940147b9e17",
+  "supplement_sha256": "2b81f28ea8c4e184b852f060e2958f954e3fa35805753d87d098f0bb909f0ea6",
+  "pending": [
+    "actual CRediT and author review and approval",
+    "Sheelu authorized full text",
+    "author-approved data/code repository deposit"
+  ]
+}

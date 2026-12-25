@@ -1,0 +1,8 @@
+{
+  "tests": {
+    "capacity": 650556,
+    "cross": 650556,
+    "partitions": 92196
+  },
+  "bad": []
+}

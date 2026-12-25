@@ -1,0 +1,15 @@
+{
+  "n": 1797,
+  "D_sha": "976926dbc4b5b953c57b8dc811e187443d4dab8bfa3b4280a5d760d8424bdd51",
+  "den": 1929514057728,
+  "upper": 1521595638256,
+  "lower": 1521595633568,
+  "gap": 2.429627284250063e-09,
+  "upper_value": 0.7885900764297497,
+  "lower_value": 0.7885900740001224,
+  "profile_count": 898,
+  "largest_profile": 1,
+  "singleton_idx": 988,
+  "checks": 898,
+  "time": 10.285789238999996
+}

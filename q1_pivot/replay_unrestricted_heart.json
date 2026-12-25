@@ -1,0 +1,23 @@
+{
+  "name": "heart",
+  "n": 231,
+  "q": 83,
+  "D_sha": "912e27c8f8b49456e36aace04277bb1420b6eb0ce5e910d432ac40a3151c137e",
+  "counts": [
+    {
+      "k": 2,
+      "q": 83,
+      "profiles": 33,
+      "ub": 65382975783,
+      "saved": 65382975783,
+      "same": true,
+      "den": 248034361344
+    }
+  ],
+  "den": 248034361344,
+  "max_ub": 65382975783,
+  "saved_max_ub": 65382975783,
+  "profiles": 33,
+  "secs": 0.09499482500007161,
+  "full_coverage": true
+}

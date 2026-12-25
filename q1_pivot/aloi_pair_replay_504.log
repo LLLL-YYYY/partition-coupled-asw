@@ -1,0 +1,9 @@
+<workspace>/q1_pivot/aloi_pair_replay04.py:56: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df=load(view);df=df.groupby('class',group_keys=False).apply(lambda g:g.sample(n=100,random_state=42)).reset_index(drop=True)
+14x6x6 2 {'k': 0, 'q': 1, 'edges': 54, 'upper': 187763394439, 'den': 214748364800, 'value': 0.8743414396373556, 'same': True, 'final_ub': 187763394439, 'reference_lower': 188733422475, 'strict': True}
+14x6x6 2 {'k': 0, 'q': 94, 'edges': 27, 'upper': 149095357692, 'den': 214748364800, 'value': 0.6942793619446457, 'same': True, 'final_ub': 144927746255, 'reference_lower': 149161448160, 'strict': True}
+14x6x6 2 {'k': 0, 'q': 92, 'edges': 28, 'upper': 150714024599, 'den': 214748364800, 'value': 0.7018168671010062, 'same': True, 'final_ub': 145064015902, 'reference_lower': 150786583744, 'strict': True}
+14x6x6 5 {'k': 0, 'q': 24, 'edges': 213, 'upper': 403076192056, 'den': 536870912000, 'value': 0.750787913903594, 'same': True, 'final_ub': 402707281880, 'reference_lower': 403937049751, 'strict': True}
+14x6x6 5 {'k': 0, 'q': 1, 'edges': 142, 'upper': 474690445841, 'den': 536870912000, 'value': 0.884179856332019, 'same': True, 'final_ub': 474690445841, 'reference_lower': 476745610019, 'strict': True}
+14x6x6 5 {'k': 0, 'q': 23, 'edges': 216, 'upper': 404480888741, 'den': 536870912000, 'value': 0.7534043653700501, 'same': True, 'final_ub': 404227767900, 'reference_lower': 405355863242, 'strict': True}
+14x6x6 5 {'k': 0, 'q': 20, 'edges': 216, 'upper': 409144737124, 'den': 536870912000, 'value': 0.7620914599373937, 'same': True, 'final_ub': 409144737124, 'reference_lower': 410054096692, 'strict': True}

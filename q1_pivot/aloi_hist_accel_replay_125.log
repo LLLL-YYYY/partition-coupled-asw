@@ -1,0 +1,1 @@
+{'view': '5x5x5', 'rows': 40000, 'blocks': 625, 'bands': 11485695, 'integer_upper': 34074151126842, 'sampled_rows': 16, 'sampled_endpoint_checks': 4590, 'strict_original': True, 'strict_legal_s2': True, 'den': 42949672960000}

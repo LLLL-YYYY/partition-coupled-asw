@@ -1,0 +1,53 @@
+ceramic bounds 0.6205462386943069 0.40331103472824237 0.403311034728228 0.41115809294431843 0.403311037289148
+ceramic pamsil 0.3582710043134949 [44 44] 0.010662773999911224
+ceramic exit=0
+wine bounds 0.6492611711765902 0.44956525176933637 0.44249738250900245 0.44566959926993466 None
+wine pamsil 0.31547050893812734 [61 53 64] 0.21766332200013494
+wine exit=0
+wdbc bounds 0.6208918944409422 0.45498730419873185 0.40739115763097855 0.4193072916436605 0.40581719028758595
+wdbc pamsil 0.3477146213857295 [336  46] 1.1986809990000893
+wdbc exit=0
+customers bounds 0.9508482863980949 0.57411075317169 0.5576707822668012 0.5604598564591408 0.5576708162395608
+customers pamsil 0.39994189645346107 [208 170] 0.734208820000049
+customers exit=0
+Traceback (most recent call last):
+  File "<workspace>/q1_pivot/original_protocol.py", line 61, in <module>
+    main(sys.argv[1])
+  File "<workspace>/q1_pivot/original_protocol.py", line 42, in main
+    k,mref,aswref,ubref,ubmref,nref=ref[name];X,metric=load(name);D=squareform(pdist(X,metric=metric));n=len(D)
+                                                       ^^^^^^^^^^
+  File "<workspace>/q1_pivot/original_protocol.py", line 39, in load
+    X=pd.read_csv(path+'/heart.dat',sep=r'\s+',header=None).iloc[:,:-1];X=pd.get_dummies(X,columns=[2,6,10,12],drop_first=True);X=StandardScaler().fit_transform(X);return X[(np.abs(zscore(X))<3).all(1)],'euclidean'
+                                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/base.py", line 907, in fit_transform
+    return self.fit(X, **fit_params).transform(X)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/preprocessing/_data.py", line 924, in fit
+    return self.partial_fit(X, y, sample_weight)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/preprocessing/_data.py", line 961, in partial_fit
+    X = validate_data(
+        ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py", line 2877, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py", line 2667, in _check_feature_names
+    feature_names_in = _get_feature_names(X)
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/utils/validation.py", line 2357, in _get_feature_names
+    raise TypeError(
+TypeError: Feature names are only supported if all input features have string names, but your input has ['int', 'str'] as feature name / column name types. If you want feature names to be stored and validated, you must convert them all to strings, by using X.columns = X.columns.astype(str) for example. Otherwise you can remove feature / column names from your input data, or convert them all to a non-string data type.
+heart exit=1
+dermatology bounds 0.83590498779012 0.7036068295634584 0.609826570214331 0.6098902607025036 None
+dermatology pamsil 0.4546216411207406 [ 29 109  72  52  21  83] 2.5960776590000023
+dermatology exit=0
+rna bounds 0.41947765108572166 0.32268769148556414 0.28690751817788906 0.28810443342371966 None
+rna pamsil 0.22498890206005215 [301 145 136 142  77] 13.882017425999948
+rna exit=0
+optdigits bounds 0.619718300666876 0.4628132970311827 0.3598135267114628 0.3618904944443144 None
+optdigits exit=124

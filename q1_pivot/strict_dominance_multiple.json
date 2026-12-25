@@ -1,0 +1,25 @@
+{
+  "name": "multiple",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 10,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 1152934178257,
+      "cert": 642601369679,
+      "strict_margin": 510332808578,
+      "den": 2147483648000
+    },
+    {
+      "k": 10,
+      "q": 50,
+      "scope": "fixed",
+      "reference_lower": 834770112408,
+      "cert": 634987346552,
+      "strict_margin": 199782765856,
+      "den": 2147483648000
+    }
+  ],
+  "secs": 5.492221676999975
+}

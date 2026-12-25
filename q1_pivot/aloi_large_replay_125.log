@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<workspace>/q1_pivot/replay_large04.py", line 13, in <module>
+    start=np.r_[0,lens.cumsum()[:-1]];assert np.all(lens>0);assert np.all(S>=r['q']) and np.all(S<=n-(r['k']-1)*r['q'])
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

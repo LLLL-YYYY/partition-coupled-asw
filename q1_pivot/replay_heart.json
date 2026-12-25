@@ -1,0 +1,17 @@
+{
+  "name": "heart",
+  "n": 231,
+  "k": 2,
+  "q": 83,
+  "profiles": 33,
+  "ub": 65382975783,
+  "cert_ub": 65382975783,
+  "den": 248034361344,
+  "ub_value": 0.2636045079750868,
+  "same": true,
+  "D_sha": "912e27c8f8b49456e36aace04277bb1420b6eb0ce5e910d432ac40a3151c137e",
+  "secs": 0.10148442799993518,
+  "k2_replay_ub": 65382975729,
+  "k2_replay_value": 0.263604507757375,
+  "k2_replay_profiles": 33
+}

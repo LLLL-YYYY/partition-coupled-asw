@@ -1,0 +1,23 @@
+{
+  "view": "5x5x5",
+  "n": 40000,
+  "d": 125,
+  "k": 1000,
+  "q": 2,
+  "den": 42949672960000,
+  "ub": 34074151126842,
+  "ub_value": 0.793350653882185,
+  "price_num": 2461666,
+  "price_den": 1048576,
+  "old_author": 0.9133565687024037,
+  "old_legal_witness_lower": 39219362983883,
+  "strict_against_legal": true,
+  "strict_against_original": true,
+  "hist_bound_seconds": 16.169418310998253,
+  "author_bound_seconds": 42.25252953900417,
+  "shared_distance_seconds": 287.513457178997,
+  "speed_ratio": 0.3826852140549818,
+  "total_with_distance_ratio": 0.9209041796954309,
+  "bands": 11485695,
+  "rss_kib": 586544
+}

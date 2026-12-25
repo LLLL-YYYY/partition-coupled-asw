@@ -1,0 +1,24 @@
+rows 0 400 hull avg 46.890625
+{'n': 400, 'd': 64, 'k': 5, 'q': 1, 'den': 429496729600, 'author_grid': 0.37602595385396853, 'legal_grid': 0.37602595385396853, 'cert': 121859811127, 'cert_value': 0.28372698260238394, 'price_num': 4373020, 'price_den': 1048576, 'hull_lines': 19112, 'dense_lines': 158400, 'hull_ratio': 0.12065656565656566, 'secs': 0.5731546140000319, 'peak_rss_kb': 253176, 'cluster_std': 6}
+0 exit=0
+rows 0 400 hull avg 4.53125
+{'n': 400, 'd': 64, 'k': 2, 'q': 1, 'den': 429496729600, 'author_grid': 0.6730066318088211, 'legal_grid': 0.6730066318088211, 'cert': 289054147361, 'cert_value': 0.6730066318088211, 'price_num': 0, 'price_den': 1048576, 'hull_lines': 1809, 'dense_lines': 159600, 'hull_ratio': 0.011334586466165414, 'secs': 0.5090651779999007, 'peak_rss_kb': 253136, 'cluster_std': 2}
+1 exit=0
+rows 0 400 hull avg 17.9375
+{'n': 400, 'd': 128, 'k': 7, 'q': 1, 'den': 429496729600, 'author_grid': 0.5658802171424031, 'legal_grid': 0.5658802171424031, 'cert': 232589347500, 'cert_value': 0.5415392748545855, 'price_num': 12616934, 'price_den': 1048576, 'hull_lines': 6967, 'dense_lines': 157600, 'hull_ratio': 0.04420685279187817, 'secs': 0.4100775599999906, 'peak_rss_kb': 253396, 'cluster_std': 3}
+2 exit=0
+rows 0 1000 hull avg 16.375
+{'n': 1000, 'd': 300, 'k': 5, 'q': 1, 'den': 1073741824000, 'author_grid': 0.6780589096676558, 'legal_grid': 0.6780589096676558, 'cert': 728022497599, 'cert_value': 0.6780237868418917, 'price_num': 3468741, 'price_den': 1048576, 'hull_lines': 15016, 'dense_lines': 996000, 'hull_ratio': 0.015076305220883534, 'secs': 0.6645649029999277, 'peak_rss_kb': 258048, 'cluster_std': 2}
+3 exit=0
+rows 0 10000 hull avg 475.140625
+rows 3200 10000 hull avg 499.93964460784315
+rows 6400 10000 hull avg 498.9399752475247
+rows 9600 10000 hull avg 498.61051324503313
+{'n': 10000, 'd': 32, 'k': 20, 'q': 1, 'den': 10737418240000, 'author_grid': 0.7743182478989474, 'legal_grid': 0.7743182478989474, 'cert': 7301430642854, 'cert_value': 0.6799987184679136, 'price_num': 104376944, 'price_den': 1048576, 'hull_lines': 4984912, 'dense_lines': 99810000, 'hull_ratio': 0.04994401362588919, 'secs': 27.140130195999973, 'peak_rss_kb': 376148, 'cluster_std': 2}
+4 exit=0
+rows 0 10000 hull avg 199.75
+rows 3200 10000 hull avg 197.1703431372549
+rows 6400 10000 hull avg 197.552599009901
+rows 9600 10000 hull avg 197.85078642384107
+{'n': 10000, 'd': 1024, 'k': 20, 'q': 1, 'den': 10737418240000, 'author_grid': 0.4540750790771097, 'legal_grid': 0.4540750790771097, 'cert': 4651061045577, 'cert_value': 0.4331638147660531, 'price_num': 56410353, 'price_den': 1048576, 'hull_lines': 1978923, 'dense_lines': 99810000, 'hull_ratio': 0.019826901112113014, 'secs': 66.27086981900015, 'peak_rss_kb': 408448, 'cluster_std': 4}
+5 exit=0

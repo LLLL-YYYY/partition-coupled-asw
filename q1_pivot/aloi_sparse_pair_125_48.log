@@ -1,0 +1,4 @@
+5x5x5 0 48 candidates 1 positive 0 elapsed 0.47099953399992955
+5x5x5 16 48 candidates 17 positive 6 elapsed 9.680760307999662
+5x5x5 32 48 candidates 33 positive 9 elapsed 19.565787986000032
+COMPLETE {'view': '5x5x5', 'cap': 48, 'q': 2, 'k': None, 'n': 40000, 'seed': 62052026, 'anchor_count': 48, 'loss': 274854520, 'upper_num': 39227648728370, 'den': 42949672960000, 'upper': 0.9133398702454287, 'original_lower_num': 39227919161327, 'original_upper_num': 39227923582890, 'strict': True, 'seconds': 28.290102010999817}

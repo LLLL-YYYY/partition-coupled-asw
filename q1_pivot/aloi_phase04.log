@@ -1,0 +1,26 @@
+<workspace>/q1_pivot/aloi_phase04.py:23: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df=load(view);df=df.groupby('class',group_keys=False).apply(lambda g:g.sample(n=100,random_state=42)).reset_index(drop=True)
+5x5x5 2 pamsil 94 0.6686712504441235 0.7145427525388146 0.6940480187023058 0.6940480187023058 0.8954552627308294
+5x5x5 2 fastmsc 94 0.6686712504441235 0.7145427525388146 0.6940480187023058 0.6940480187023058 0.8954552627308294
+5x5x5 2 dynmsc 1 0.6467565067151209 0.8989414824507823 0.8210544689139351 0.8954552627308294 0.8954552627308294
+5x5x5 5 pamsil 24 0.47806841794290383 0.7623112234093785 0.6456548639405518 0.7602404538616538 0.8951101848371327
+5x5x5 5 fastmsc 19 0.4732522931811366 0.7781139828984562 0.6458018941245973 0.7765521197319031 0.8951101848371327
+5x5x5 5 dynmsc 28 0.41630960438602654 0.7518455007784354 0.5094512165356427 0.7492843819316477 0.8951101848371327
+<workspace>/q1_pivot/aloi_phase04.py:23: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df=load(view);df=df.groupby('class',group_keys=False).apply(lambda g:g.sample(n=100,random_state=42)).reset_index(drop=True)
+14x6x6 2 pamsil 94 0.6402911008561487 0.6945871926817037 0.6748724088771269 0.6748724088771269 0.8743414396373556
+14x6x6 2 fastmsc 92 0.6392995421986787 0.7021548197694213 0.6755069638695568 0.6755069638695568 0.8743414396373556
+14x6x6 2 dynmsc 1 0.6439019391799796 0.8788585652873633 0.8037074937298894 0.8743414396373556 0.8743414396373556
+14x6x6 5 pamsil 24 0.47325691900644107 0.752391481497908 0.6436738694347441 0.7501007651537657 0.884179856332019
+14x6x6 5 fastmsc 23 0.47093971569729165 0.7550342275774208 0.6437215499039739 0.7529328910633921 0.884179856332019
+Traceback (most recent call last):
+  File "<workspace>/q1_pivot/aloi_phase04.py", line 54, in <module>
+    if __name__=='__main__':certs(sys.argv[1])
+                            ^^^^^^^^^^^^^^^^^^
+  File "<workspace>/q1_pivot/aloi_phase04.py", line 45, in certs
+    f=CC.certify(D,kk,q0,LC.run(D,ks=(kk,),min_size=q0)[0]);rs.append(one(D,U,C,P,TH,f));rows.append(f)
+                                                                      ^^^^^^^^^^^^^^^^^
+  File "<workspace>/q1_pivot/replay_independent_phase03.py", line 28, in one
+    if max(check)>r['ub']:raise RuntimeError(('dual-only needed',max(check),r['ub']))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('dual-only needed', 409342769451, 409342769067)

@@ -1,0 +1,23 @@
+{
+  "reference_lower_num": 6137798004,
+  "reference_upper_num": 6137798008,
+  "upper_num": 5726623064,
+  "edges": 28,
+  "selected": 4,
+  "den": 8589934592,
+  "seconds": 0.0007677349999539729,
+  "profile_seconds": 0.0002580120003585762,
+  "graph_delta_seconds": 0.00034649199960767874,
+  "edge_pack_seconds": 0.00016323099998771795,
+  "replay_seconds": 0.0002055540003311762,
+  "total_with_replay": 0.0009732890002851491,
+  "n": 8,
+  "q": 2,
+  "cluster_count": null,
+  "neighbors": 12,
+  "legacy_rounding": false,
+  "matrix_sha256": "b307bcfeb23fa20be5ba40ab1e0bd59004631f0e77c758f0fadb3d845dfd6118",
+  "certified_upper": 0.6666666669771075,
+  "reference_lower": 0.7145337299443781,
+  "strict_reference": true
+}

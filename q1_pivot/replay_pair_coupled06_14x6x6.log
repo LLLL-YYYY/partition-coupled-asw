@@ -1,0 +1,1 @@
+{'view': '14x6x6', 'sample_seed': 20260625, 'source_blocks': 91, 'profile_rows': 128, 'bands_checked': 15488, 'selected_all_aggregate': True, 'sample_pairs': 64, 'new_wins': 64, 'ties': 0, 'losses': 0, 'prior_mean_loss': 0.001086068295990117, 'new_mean_loss': 0.09795705592841841, 'seconds': 176.89254761300003}

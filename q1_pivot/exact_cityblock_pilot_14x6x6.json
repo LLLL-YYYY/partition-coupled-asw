@@ -1,0 +1,26 @@
+{
+  "view": "14x6x6",
+  "grid_proof": {
+    "scale": 42,
+    "max_abs_scaled": 2297946701824,
+    "max_scaled_partial_sum": 2316330275438592,
+    "exact_limit": 9007199254740992
+  },
+  "paired_new_seconds": [
+    0.37599228299995957,
+    0.39016456600029414,
+    0.4092178900000363
+  ],
+  "paired_reference_seconds": [
+    1.9965320369997244,
+    1.9318596819998675,
+    2.0058085929999834
+  ],
+  "ratio": 0.19542113964102045,
+  "sample_hashes": [
+    "8ae19d814ec8016dd422e78a048143cd5452092d5c52d375ad8c4d5a0734258a",
+    "0dd3e4a40abddbfd4f8b80cf73242033c4d3dda8af9840354e571a93a88677b5",
+    "29d05d0ee983806207117c913205acf7d1e006c2cbd576adb9308cb0f60642dc"
+  ],
+  "warning": "Contended exploratory timing only; exact equality tested on 3 blocks"
+}

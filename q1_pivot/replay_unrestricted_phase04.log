@@ -1,0 +1,89 @@
+ceramic {'k': 2, 'q': 44, 'profiles': 1, 'ub': 38108569736, 'saved': 38108569736, 'same': True, 'den': 94489280512}
+COMPLETE ceramic 1 0.403311037289148 0.021069392000072185
+wine {'k': 2, 'q': 53, 'profiles': 37, 'ub': 77726105116, 'saved': 77726105116, 'same': True, 'den': 191126044672}
+wine {'k': 3, 'q': 53, 'profiles': 13, 'ub': 84572775188, 'saved': 84572775188, 'same': True, 'den': 191126044672}
+COMPLETE wine 50 0.4424973861262035 0.062434672999984286
+wdbc {'k': 2, 'q': 46, 'profiles': 146, 'ub': 167099406219, 'saved': 167099406219, 'same': True, 'den': 410169376768}
+wdbc {'k': 3, 'q': 46, 'profiles': 163, 'ub': 170308498682, 'saved': 170308498682, 'same': True, 'den': 410169376768}
+wdbc {'k': 4, 'q': 46, 'profiles': 149, 'ub': 171140233731, 'saved': 171140233731, 'same': True, 'den': 410169376768}
+wdbc {'k': 5, 'q': 46, 'profiles': 122, 'ub': 174211466059, 'saved': 174211466059, 'same': True, 'den': 410169376768}
+wdbc {'k': 6, 'q': 46, 'profiles': 89, 'ub': 178152200523, 'saved': 178152200523, 'same': True, 'den': 410169376768}
+wdbc {'k': 7, 'q': 46, 'profiles': 52, 'ub': 181643102596, 'saved': 181643102596, 'same': True, 'den': 410169376768}
+wdbc {'k': 8, 'q': 46, 'profiles': 13, 'ub': 184423024507, 'saved': 184423024507, 'same': True, 'den': 410169376768}
+COMPLETE wdbc 734 0.44962650785924796 0.4760171169999694
+customers {'k': 2, 'q': 170, 'profiles': 20, 'ub': 226344313221, 'saved': 226344313221, 'same': True, 'den': 405874409472}
+COMPLETE customers 20 0.5576708162395608 0.2464898279999943
+heart {'k': 2, 'q': 83, 'profiles': 33, 'ub': 65382975783, 'saved': 65382975783, 'same': True, 'den': 248034361344}
+COMPLETE heart 33 0.2636045079750868 0.09499482500007161
+dermatology {'k': 2, 'q': 21, 'profiles': 163, 'ub': 157870880296, 'saved': 157870880296, 'same': True, 'den': 392989507584}
+dermatology {'k': 3, 'q': 21, 'profiles': 203, 'ub': 193851902805, 'saved': 193851902805, 'same': True, 'den': 392989507584}
+dermatology {'k': 4, 'q': 21, 'profiles': 212, 'ub': 214766767566, 'saved': 214766767566, 'same': True, 'den': 392989507584}
+dermatology {'k': 5, 'q': 21, 'profiles': 209, 'ub': 229001119289, 'saved': 229001119289, 'same': True, 'den': 392989507584}
+dermatology {'k': 6, 'q': 21, 'profiles': 201, 'ub': 239655458426, 'saved': 239655458426, 'same': True, 'den': 392989507584}
+dermatology {'k': 7, 'q': 21, 'profiles': 188, 'ub': 247323993628, 'saved': 247323993628, 'same': True, 'den': 392989507584}
+dermatology {'k': 8, 'q': 21, 'profiles': 174, 'ub': 253082590300, 'saved': 253082590300, 'same': True, 'den': 392989507584}
+dermatology {'k': 9, 'q': 21, 'profiles': 158, 'ub': 257665652649, 'saved': 257665652649, 'same': True, 'den': 392989507584}
+dermatology {'k': 10, 'q': 21, 'profiles': 141, 'ub': 261438830488, 'saved': 261438830488, 'same': True, 'den': 392989507584}
+dermatology {'k': 11, 'q': 21, 'profiles': 123, 'ub': 264630746376, 'saved': 264630746376, 'same': True, 'den': 392989507584}
+dermatology {'k': 12, 'q': 21, 'profiles': 105, 'ub': 267373885085, 'saved': 267373885085, 'same': True, 'den': 392989507584}
+dermatology {'k': 13, 'q': 21, 'profiles': 86, 'ub': 269762184869, 'saved': 269762184869, 'same': True, 'den': 392989507584}
+dermatology {'k': 14, 'q': 21, 'profiles': 67, 'ub': 271855279058, 'saved': 271855279058, 'same': True, 'den': 392989507584}
+dermatology {'k': 15, 'q': 21, 'profiles': 48, 'ub': 273634972309, 'saved': 273634972309, 'same': True, 'den': 392989507584}
+dermatology {'k': 16, 'q': 21, 'profiles': 29, 'ub': 275094703452, 'saved': 275094703452, 'same': True, 'den': 392989507584}
+dermatology {'k': 17, 'q': 21, 'profiles': 9, 'ub': 276197251173, 'saved': 276197251173, 'same': True, 'den': 392989507584}
+COMPLETE dermatology 2116 0.7028107515414108 0.9372404199999664
+rna {'k': 2, 'q': 77, 'profiles': 324, 'ub': 185378848040, 'saved': 185378848040, 'same': True, 'den': 860067201024}
+rna {'k': 3, 'q': 77, 'profiles': 381, 'ub': 209740384891, 'saved': 209740384891, 'same': True, 'den': 860067201024}
+rna {'k': 4, 'q': 77, 'profiles': 370, 'ub': 229928706599, 'saved': 229928706599, 'same': True, 'den': 860067201024}
+rna {'k': 5, 'q': 77, 'profiles': 333, 'ub': 246759746881, 'saved': 246759746881, 'same': True, 'den': 860067201024}
+rna {'k': 6, 'q': 77, 'profiles': 283, 'ub': 258355289441, 'saved': 258355289441, 'same': True, 'den': 860067201024}
+rna {'k': 7, 'q': 77, 'profiles': 225, 'ub': 265928615087, 'saved': 265928615087, 'same': True, 'den': 860067201024}
+rna {'k': 8, 'q': 77, 'profiles': 162, 'ub': 271098636958, 'saved': 271098636958, 'same': True, 'den': 860067201024}
+rna {'k': 9, 'q': 77, 'profiles': 97, 'ub': 274712647624, 'saved': 274712647624, 'same': True, 'den': 860067201024}
+rna {'k': 10, 'q': 77, 'profiles': 28, 'ub': 276912501967, 'saved': 276912501967, 'same': True, 'den': 860067201024}
+COMPLETE rna 2203 0.3219661226905371 25.713797919000058
+optdigits {'k': 2, 'q': 50, 'profiles': 1099, 'ub': 586981029676, 'saved': 586981029676, 'same': True, 'den': 2465311227904}
+optdigits {'k': 3, 'q': 50, 'profiles': 1431, 'ub': 667874917239, 'saved': 667874917239, 'same': True, 'den': 2465311227904}
+optdigits {'k': 4, 'q': 50, 'profiles': 1573, 'ub': 717498484764, 'saved': 717498484764, 'same': True, 'den': 2465311227904}
+optdigits {'k': 5, 'q': 50, 'profiles': 1637, 'ub': 757630818764, 'saved': 757630818764, 'same': True, 'den': 2465311227904}
+optdigits {'k': 6, 'q': 50, 'profiles': 1664, 'ub': 791155783770, 'saved': 791155783770, 'same': True, 'den': 2465311227904}
+optdigits {'k': 7, 'q': 50, 'profiles': 1669, 'ub': 820102889527, 'saved': 820102889527, 'same': True, 'den': 2465311227904}
+optdigits {'k': 8, 'q': 50, 'profiles': 1660, 'ub': 845263567891, 'saved': 845263567891, 'same': True, 'den': 2465311227904}
+optdigits {'k': 9, 'q': 50, 'profiles': 1641, 'ub': 867376868759, 'saved': 867376868759, 'same': True, 'den': 2465311227904}
+optdigits {'k': 10, 'q': 50, 'profiles': 1617, 'ub': 887052343732, 'saved': 887052343732, 'same': True, 'den': 2465311227904}
+optdigits {'k': 11, 'q': 50, 'profiles': 1588, 'ub': 904734834342, 'saved': 904734834342, 'same': True, 'den': 2465311227904}
+optdigits {'k': 12, 'q': 50, 'profiles': 1555, 'ub': 920769704672, 'saved': 920769704672, 'same': True, 'den': 2465311227904}
+optdigits {'k': 13, 'q': 50, 'profiles': 1520, 'ub': 935411976161, 'saved': 935411976161, 'same': True, 'den': 2465311227904}
+optdigits {'k': 14, 'q': 50, 'profiles': 1483, 'ub': 948882166221, 'saved': 948882166221, 'same': True, 'den': 2465311227904}
+optdigits {'k': 15, 'q': 50, 'profiles': 1443, 'ub': 961321638572, 'saved': 961321638572, 'same': True, 'den': 2465311227904}
+optdigits {'k': 16, 'q': 50, 'profiles': 1403, 'ub': 972871693561, 'saved': 972871693561, 'same': True, 'den': 2465311227904}
+optdigits {'k': 17, 'q': 50, 'profiles': 1361, 'ub': 983639890977, 'saved': 983639890977, 'same': True, 'den': 2465311227904}
+optdigits {'k': 18, 'q': 50, 'profiles': 1319, 'ub': 993716781876, 'saved': 993716781876, 'same': True, 'den': 2465311227904}
+optdigits {'k': 19, 'q': 50, 'profiles': 1276, 'ub': 1003184025146, 'saved': 1003184025146, 'same': True, 'den': 2465311227904}
+optdigits {'k': 20, 'q': 50, 'profiles': 1232, 'ub': 1012112396067, 'saved': 1012112396067, 'same': True, 'den': 2465311227904}
+optdigits {'k': 21, 'q': 50, 'profiles': 1187, 'ub': 1020541395319, 'saved': 1020541395319, 'same': True, 'den': 2465311227904}
+optdigits {'k': 22, 'q': 50, 'profiles': 1142, 'ub': 1028513929359, 'saved': 1028513929359, 'same': True, 'den': 2465311227904}
+optdigits {'k': 23, 'q': 50, 'profiles': 1097, 'ub': 1036073668353, 'saved': 1036073668353, 'same': True, 'den': 2465311227904}
+optdigits {'k': 24, 'q': 50, 'profiles': 1051, 'ub': 1043259762267, 'saved': 1043259762267, 'same': True, 'den': 2465311227904}
+optdigits {'k': 25, 'q': 50, 'profiles': 1005, 'ub': 1050095537785, 'saved': 1050095537785, 'same': True, 'den': 2465311227904}
+optdigits {'k': 26, 'q': 50, 'profiles': 958, 'ub': 1056614022777, 'saved': 1056614022777, 'same': True, 'den': 2465311227904}
+optdigits {'k': 27, 'q': 50, 'profiles': 911, 'ub': 1062841896421, 'saved': 1062841896421, 'same': True, 'den': 2465311227904}
+optdigits {'k': 28, 'q': 50, 'profiles': 865, 'ub': 1068801774913, 'saved': 1068801774913, 'same': True, 'den': 2465311227904}
+optdigits {'k': 29, 'q': 50, 'profiles': 817, 'ub': 1074503185125, 'saved': 1074503185125, 'same': True, 'den': 2465311227904}
+optdigits {'k': 30, 'q': 50, 'profiles': 770, 'ub': 1079967695679, 'saved': 1079967695679, 'same': True, 'den': 2465311227904}
+optdigits {'k': 31, 'q': 50, 'profiles': 722, 'ub': 1085210369934, 'saved': 1085210369934, 'same': True, 'den': 2465311227904}
+optdigits {'k': 32, 'q': 50, 'profiles': 675, 'ub': 1090241355662, 'saved': 1090241355662, 'same': True, 'den': 2465311227904}
+optdigits {'k': 33, 'q': 50, 'profiles': 627, 'ub': 1095077532634, 'saved': 1095077532634, 'same': True, 'den': 2465311227904}
+optdigits {'k': 34, 'q': 50, 'profiles': 579, 'ub': 1099726160515, 'saved': 1099726160515, 'same': True, 'den': 2465311227904}
+optdigits {'k': 35, 'q': 50, 'profiles': 531, 'ub': 1104192084526, 'saved': 1104192084526, 'same': True, 'den': 2465311227904}
+optdigits {'k': 36, 'q': 50, 'profiles': 483, 'ub': 1108481279767, 'saved': 1108481279767, 'same': True, 'den': 2465311227904}
+optdigits {'k': 37, 'q': 50, 'profiles': 434, 'ub': 1112600222958, 'saved': 1112600222958, 'same': True, 'den': 2465311227904}
+optdigits {'k': 38, 'q': 50, 'profiles': 386, 'ub': 1116550771884, 'saved': 1116550771884, 'same': True, 'den': 2465311227904}
+optdigits {'k': 39, 'q': 50, 'profiles': 338, 'ub': 1120336503630, 'saved': 1120336503630, 'same': True, 'den': 2465311227904}
+optdigits {'k': 40, 'q': 50, 'profiles': 289, 'ub': 1123953602768, 'saved': 1123953602768, 'same': True, 'den': 2465311227904}
+optdigits {'k': 41, 'q': 50, 'profiles': 241, 'ub': 1127399996537, 'saved': 1127399996537, 'same': True, 'den': 2465311227904}
+optdigits {'k': 42, 'q': 50, 'profiles': 192, 'ub': 1130657220104, 'saved': 1130657220104, 'same': True, 'den': 2465311227904}
+optdigits {'k': 43, 'q': 50, 'profiles': 143, 'ub': 1133704466474, 'saved': 1133704466474, 'same': True, 'den': 2465311227904}
+optdigits {'k': 44, 'q': 50, 'profiles': 94, 'ub': 1136522969081, 'saved': 1136522969081, 'same': True, 'den': 2465311227904}
+optdigits {'k': 45, 'q': 50, 'profiles': 45, 'ub': 1139055274618, 'saved': 1139055274618, 'same': True, 'den': 2465311227904}
+COMPLETE optdigits 43753 0.46203305356558216 106.173083561

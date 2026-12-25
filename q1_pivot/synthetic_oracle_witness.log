@@ -1,0 +1,12 @@
+{'n': 400, 'd': 64, 'k': 5, 'std': 6, 'lower': 106823834021, 'upper': 106823834903, 'den': 429496729600, 'lower_value': 0.24871862032683567, 'upper_value': 0.24871862238040193, 'stream_cert': 0.28372698260238394, 'D_sha': '92eb63136949a1a86264ea224429824d3d7e1e88ab057e88648e0e87b9c13acd', 'secs': 0.026500086999931227, 'kind': 'oracle generating label partition; not a trained clustering'}
+0 exit=0
+{'n': 400, 'd': 64, 'k': 2, 'std': 2, 'lower': 289054146465, 'upper': 289054147361, 'den': 429496729600, 'lower_value': 0.6730066297226586, 'upper_value': 0.6730066318088211, 'stream_cert': 0.6730066318088211, 'D_sha': '4dc9c8f93ef2a3a008679ec78373edb55b6c4dce4c79a0f1f3bc43254cc14fc6', 'secs': 0.01792476000014176, 'kind': 'oracle generating label partition; not a trained clustering'}
+1 exit=0
+{'n': 400, 'd': 128, 'k': 7, 'std': 3, 'lower': 223993754876, 'upper': 223993755650, 'den': 429496729600, 'lower_value': 0.5215261012222618, 'upper_value': 0.521526103024371, 'stream_cert': 0.5415392748545855, 'D_sha': 'c96f25a7886eefce9ba62ae86b87de306197e7234cb8bf8e33cf90bbe2a4aef1', 'secs': 0.039582056999961424, 'kind': 'oracle generating label partition; not a trained clustering'}
+2 exit=0
+{'n': 1000, 'd': 300, 'k': 5, 'std': 2, 'lower': 716972939788, 'upper': 716972941374, 'den': 1073741824000, 'lower_value': 0.6677330842129886, 'upper_value': 0.6677330856900662, 'stream_cert': 0.6780237868418917, 'D_sha': '953d9ec1cac758bf38bb8fc53f83a0f8213fbfe3b1d0283f93bc30fdc6322b75', 'secs': 0.17312711899990063, 'kind': 'oracle generating label partition; not a trained clustering'}
+3 exit=0
+{'n': 10000, 'd': 32, 'k': 20, 'std': 2, 'lower': 6720247490479, 'upper': 6720247521272, 'den': 10737418240000, 'lower_value': 0.625871819488611, 'upper_value': 0.6258718223564327, 'stream_cert': 0.6799987184679136, 'D_sha': '35273e64d1a5618f49d4bd8081418bc28b06f09ce41bb73317ca2998640babd4', 'secs': 11.000470481999855, 'kind': 'oracle generating label partition; not a trained clustering'}
+4 exit=0
+{'n': 10000, 'd': 1024, 'k': 20, 'std': 4, 'lower': 4480219964044, 'upper': 4480219977303, 'den': 10737418240000, 'lower_value': 0.41725299917571246, 'upper_value': 0.4172530004105531, 'stream_cert': 0.4331638147660531, 'D_sha': '57f446fcd58930303556e46e8e4e9e843106f6fc2450f51d342dc4a77c4ccda5', 'secs': 48.801810122000006, 'kind': 'oracle generating label partition; not a trained clustering'}
+5 exit=0

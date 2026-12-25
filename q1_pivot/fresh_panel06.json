@@ -1,0 +1,90 @@
+[
+  {
+    "name": "ecoli",
+    "q": 1,
+    "ref": 0.8538590609982964,
+    "amgm": 0.8394569462176323,
+    "analytic": 0.8392433644233582,
+    "strict": true,
+    "rel": 0.017117223722905976,
+    "selected": 74,
+    "D_sha": "ef12d64c3fa3d03b2153b96095db5e862687e7bf19c7d810553ad0dabab95fa3"
+  },
+  {
+    "name": "ecoli",
+    "q": 2,
+    "ref": 0.8268360269638444,
+    "amgm": 0.7782620094034688,
+    "analytic": 0.7776713857449413,
+    "strict": true,
+    "rel": 0.05946117442346624,
+    "selected": 139,
+    "D_sha": "ef12d64c3fa3d03b2153b96095db5e862687e7bf19c7d810553ad0dabab95fa3"
+  },
+  {
+    "name": "sonar",
+    "q": 1,
+    "ref": 0.533308715478947,
+    "amgm": 0.5143847830566721,
+    "analytic": 0.5103979563886801,
+    "strict": true,
+    "rel": 0.042959656246554005,
+    "selected": 46,
+    "D_sha": "e0ac5a12f4f9aabbc6d31cbba06d706b04874a0db78e4675f2fd32c90a94966e"
+  },
+  {
+    "name": "sonar",
+    "q": 2,
+    "ref": 0.5304845963748028,
+    "amgm": 0.511480059591122,
+    "analytic": 0.5078059105166736,
+    "strict": true,
+    "rel": 0.04275088478178197,
+    "selected": 47,
+    "D_sha": "e0ac5a12f4f9aabbc6d31cbba06d706b04874a0db78e4675f2fd32c90a94966e"
+  },
+  {
+    "name": "vehicle",
+    "q": 1,
+    "ref": 0.788487071518172,
+    "amgm": 0.7437856099039898,
+    "analytic": 0.7433869078310633,
+    "strict": true,
+    "rel": 0.0571983553265771,
+    "selected": 365,
+    "D_sha": "e2c0c895eb6db1fb1a1442de857ef5bb3c3183cf85e97654fe649e1fe8397df6"
+  },
+  {
+    "name": "vehicle",
+    "q": 2,
+    "ref": 0.7866908345871273,
+    "amgm": 0.7373032381969458,
+    "analytic": 0.7368451655571554,
+    "strict": true,
+    "rel": 0.06336119201913924,
+    "selected": 389,
+    "D_sha": "e2c0c895eb6db1fb1a1442de857ef5bb3c3183cf85e97654fe649e1fe8397df6"
+  },
+  {
+    "name": "car",
+    "q": 1,
+    "ref": 0.7664073873311281,
+    "amgm": 0.766407486051321,
+    "analytic": 0.766407486051321,
+    "strict": false,
+    "rel": -1.2880903099461963e-07,
+    "selected": 0,
+    "D_sha": "5a44c0a16d54b5c53849563b5c3eaaa9d0b8c0a50495d0ef289893baff95d227"
+  },
+  {
+    "name": "car",
+    "q": 2,
+    "ref": 0.7664073873311281,
+    "amgm": 0.766407486051321,
+    "analytic": 0.766407486051321,
+    "strict": false,
+    "rel": -1.2880903099461963e-07,
+    "selected": 0,
+    "D_sha": "5a44c0a16d54b5c53849563b5c3eaaa9d0b8c0a50495d0ef289893baff95d227"
+  }
+]

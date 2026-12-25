@@ -1,0 +1,50 @@
+[
+  {
+    "k": 0,
+    "q": 24,
+    "edges": 213,
+    "upper": 403076192056,
+    "den": 536870912000,
+    "value": 0.750787913903594,
+    "same": true,
+    "final_ub": 402707281880,
+    "reference_lower": 403937049751,
+    "strict": true
+  },
+  {
+    "k": 0,
+    "q": 1,
+    "edges": 142,
+    "upper": 474690445841,
+    "den": 536870912000,
+    "value": 0.884179856332019,
+    "same": true,
+    "final_ub": 474690445841,
+    "reference_lower": 476745610019,
+    "strict": true
+  },
+  {
+    "k": 0,
+    "q": 23,
+    "edges": 216,
+    "upper": 404480888741,
+    "den": 536870912000,
+    "value": 0.7534043653700501,
+    "same": true,
+    "final_ub": 404227767900,
+    "reference_lower": 405355863242,
+    "strict": true
+  },
+  {
+    "k": 0,
+    "q": 20,
+    "edges": 216,
+    "upper": 409144737124,
+    "den": 536870912000,
+    "value": 0.7620914599373937,
+    "same": true,
+    "final_ub": 409144737124,
+    "reference_lower": 410054096692,
+    "strict": true
+  }
+]

@@ -1,0 +1,12 @@
+{'name': 'seeds', 'D_sha': '0972f7713881de230e0e5ead17fe8432243d8e54072b992f65f8d619205ca8e5', 'results': [{'k': 3, 'q': 1, 'profiles': 139, 'ub': 133394580929, 'saved': 133394580929, 'same': True, 'den': 225485783040}, {'k': 3, 'q': 17, 'profiles': 107, 'ub': 133225523863, 'saved': 133225523863, 'same': True, 'den': 225485783040}], 'secs': 0.1298520269999699}
+seeds exit=0
+{'name': 'glass', 'D_sha': 'c9ea5250b10f84644144d0fe3eb905de38003ebe08cc55be186ad19223e9dea7', 'results': [{'k': 6, 'q': 1, 'profiles': 174, 'ub': 151203900777, 'saved': 151203900777, 'same': True, 'den': 229780750336}, {'k': 6, 'q': 8, 'profiles': 139, 'ub': 138829350826, 'saved': 138829350826, 'same': True, 'den': 229780750336}], 'secs': 0.13214514700007385}
+glass exit=0
+{'name': 'ionosphere', 'D_sha': '9ca4c23bf549e2bd03bd1221ac43a6c696152cb379e7d17b9c08a9974fea7bd5', 'results': [{'k': 2, 'q': 1, 'profiles': 175, 'ub': 166788993664, 'saved': 166788993664, 'same': True, 'den': 376883380224}, {'k': 2, 'q': 43, 'profiles': 133, 'ub': 166788993680, 'saved': 166788993680, 'same': True, 'den': 376883380224}], 'secs': 0.32502624099993227}
+ionosphere exit=0
+{'name': 'libras', 'D_sha': '2e91f05cc3337e5b1429f1e32c58be0025f613be8ae5fd0858091961b1131923', 'results': [{'k': 15, 'q': 1, 'profiles': 323, 'ub': 205583469635, 'saved': 205583469635, 'same': True, 'den': 386547056640}, {'k': 15, 'q': 6, 'profiles': 253, 'ub': 205557344171, 'saved': 205557344171, 'same': True, 'den': 386547056640}], 'secs': 0.4397545209999407}
+libras exit=0
+{'name': 'segment', 'D_sha': '5518b2fa56249e9786c11c75547f063e95de7ecbb77bfe28f9ebbb9b3cc6aa69', 'results': [{'k': 7, 'q': 1, 'profiles': 1975, 'ub': 1971512004705, 'saved': 1971512004705, 'same': True, 'den': 2480343613440}, {'k': 7, 'q': 82, 'profiles': 1489, 'ub': 1487681175061, 'saved': 1487681175061, 'same': True, 'den': 2480343613440}], 'secs': 16.964585959000033}
+segment exit=0
+{'name': 'multiple', 'D_sha': '8478688a27047a993d745be3fa093fd0b4010a4bb5c43ae0a9cc0ac72a675d62', 'results': [{'k': 10, 'q': 1, 'profiles': 1792, 'ub': 642601369679, 'saved': 642601369679, 'same': True, 'den': 2147483648000}, {'k': 10, 'q': 50, 'profiles': 1351, 'ub': 634987346552, 'saved': 634987346552, 'same': True, 'den': 2147483648000}], 'secs': 13.405932295000184}
+multiple exit=0

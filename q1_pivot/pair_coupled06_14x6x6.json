@@ -1,0 +1,26 @@
+{
+  "view": "14x6x6",
+  "n": 40000,
+  "q": 2,
+  "k": null,
+  "edges": 327862,
+  "positive": 294659,
+  "selected": 18420,
+  "loss": 1969334326750,
+  "upper_num": 36704486442666,
+  "den": 42949672960000,
+  "upper": 0.8545929203430657,
+  "old_lower": 0.9004449745633639,
+  "old_upper": 0.9004450582297518,
+  "strict_abs": 0.045852054220298304,
+  "strict": true,
+  "grid": {
+    "scale": 42,
+    "max_abs_scaled": 2297946701824,
+    "max_scaled_partial_sum": 2316330275438592,
+    "exact_limit": 9007199254740992
+  },
+  "triangle_slack_grid": 1582,
+  "selected_python_replay": 18420,
+  "seconds": 295.27527501400004
+}

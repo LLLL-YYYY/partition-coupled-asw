@@ -1,0 +1,16 @@
+{'name': 'ceramic', 'n': 88, 'k': 2, 'q': 44, 'profiles': 1, 'ub': 38108569736, 'cert_ub': 38108569736, 'den': 94489280512, 'ub_value': 0.403311037289148, 'same': True, 'D_sha': '024fe4c7d24628812c6564583a0cda6ba6a76c50ce923e70e589d9034e91a9e0', 'secs': 0.02056722899999386}
+ceramic exit=0
+{'name': 'wine', 'n': 178, 'k': 3, 'q': 53, 'profiles': 13, 'ub': 84572775188, 'cert_ub': 84572775188, 'den': 191126044672, 'ub_value': 0.4424973861262035, 'same': True, 'D_sha': '8cd058a796d6b4ed867b99ddf6cec52165f0d5e87a6dc8f3676bf59ad3441f1e', 'secs': 0.058841963999952895}
+wine exit=0
+{'name': 'wdbc', 'n': 382, 'k': 2, 'q': 46, 'profiles': 146, 'ub': 167099406219, 'cert_ub': 167099406219, 'den': 410169376768, 'ub_value': 0.4073912283156984, 'same': True, 'D_sha': '4769fd916090bf2e35b93313981b0c25d644fc36e7c8b84ac93c1b152c7f9280', 'secs': 0.31760931700000583, 'k2_replay_ub': 166453784022, 'k2_replay_value': 0.40581719028758595, 'k2_replay_profiles': 146}
+wdbc exit=0
+{'name': 'customers', 'n': 378, 'k': 2, 'q': 170, 'profiles': 20, 'ub': 226344313221, 'cert_ub': 226344313221, 'den': 405874409472, 'ub_value': 0.5576708162395608, 'same': True, 'D_sha': 'b1fe295668e8e7f5080280abe1ab47caf9346913c4b403232eb15fdfaa6eccaa', 'secs': 0.27564038999992135, 'k2_replay_ub': 226344313221, 'k2_replay_value': 0.5576708162395608, 'k2_replay_profiles': 20}
+customers exit=0
+{'name': 'heart', 'n': 231, 'k': 2, 'q': 83, 'profiles': 33, 'ub': 65382975783, 'cert_ub': 65382975783, 'den': 248034361344, 'ub_value': 0.2636045079750868, 'same': True, 'D_sha': '912e27c8f8b49456e36aace04277bb1420b6eb0ce5e910d432ac40a3151c137e', 'secs': 0.10148442799993518, 'k2_replay_ub': 65382975729, 'k2_replay_value': 0.263604507757375, 'k2_replay_profiles': 33}
+heart exit=0
+{'name': 'dermatology', 'n': 366, 'k': 6, 'q': 21, 'profiles': 201, 'ub': 239655458426, 'cert_ub': 239655458426, 'den': 392989507584, 'ub_value': 0.6098266080927734, 'same': True, 'D_sha': '1a145f770a5c733301421bd4e10a7b3b272cfb1f76169d23a42b53c2d708a756', 'secs': 0.2920202010000139}
+dermatology exit=0
+{'name': 'rna', 'n': 801, 'k': 5, 'q': 77, 'profiles': 333, 'ub': 246759746881, 'cert_ub': 246759746881, 'den': 860067201024, 'ub_value': 0.2869075190720059, 'same': True, 'D_sha': '415631705b96393bac912f77faa69379660dd6b8937b4ef657df6c0dcac101a0', 'secs': 25.338570560999983}
+rna exit=0
+{'name': 'optdigits', 'n': 2296, 'k': 10, 'q': 50, 'profiles': 1617, 'ub': 887052343732, 'cert_ub': 887052343732, 'den': 2465311227904, 'ub_value': 0.35981353335504385, 'same': True, 'D_sha': '0e93c932607f792132bf4416822433f9810c5b5ef8d68a039348a5400428c081', 'secs': 14.491115069000102}
+optdigits exit=0

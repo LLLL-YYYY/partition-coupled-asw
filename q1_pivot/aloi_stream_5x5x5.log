@@ -1,0 +1,28 @@
+<workspace>/q1_pivot/aloi_stream04.py:12: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  t0=time.perf_counter();df=load(view);df=df.groupby('class',group_keys=False).apply(lambda g:g.sample(n=40,random_state=42)).reset_index(drop=True)
+5x5x5 rows 32 40000 hull 3094 seconds 0.8624733720000677 rss 1460744
+5x5x5 rows 1632 40000 hull 1963180 seconds 35.73665563899999 rss 1460744
+5x5x5 rows 3232 40000 hull 3690708 seconds 72.52093291900019 rss 1460744
+5x5x5 rows 4832 40000 hull 5453996 seconds 109.06237557700001 rss 1460744
+5x5x5 rows 6432 40000 hull 6614520 seconds 144.2872027850001 rss 1460744
+5x5x5 rows 8032 40000 hull 9442388 seconds 180.54167189500004 rss 1460744
+5x5x5 rows 9632 40000 hull 11144622 seconds 216.89596969800004 rss 1460744
+5x5x5 rows 11232 40000 hull 12440311 seconds 250.78868476800017 rss 1460744
+5x5x5 rows 12832 40000 hull 13429360 seconds 284.209051948 rss 1460744
+5x5x5 rows 14432 40000 hull 15615730 seconds 319.6179507480001 rss 1460744
+5x5x5 rows 16032 40000 hull 17746107 seconds 354.4427950200002 rss 1460744
+5x5x5 rows 17632 40000 hull 22496932 seconds 388.92782894000015 rss 1460744
+5x5x5 rows 19232 40000 hull 28771472 seconds 423.044939378 rss 1460744
+5x5x5 rows 20832 40000 hull 31524102 seconds 457.94381106900005 rss 1460744
+5x5x5 rows 22432 40000 hull 33799834 seconds 491.5944241300001 rss 1460744
+5x5x5 rows 24032 40000 hull 36212982 seconds 526.1353047800001 rss 1460744
+5x5x5 rows 25632 40000 hull 37766270 seconds 560.5020031650001 rss 1460744
+5x5x5 rows 27232 40000 hull 40022879 seconds 595.1642533840002 rss 1460744
+5x5x5 rows 28832 40000 hull 42052908 seconds 629.1841967930002 rss 1460744
+5x5x5 rows 30432 40000 hull 44475583 seconds 662.752594391 rss 1460744
+5x5x5 rows 32032 40000 hull 46081683 seconds 696.931713486 rss 1460744
+5x5x5 rows 33632 40000 hull 47123180 seconds 730.6978442320001 rss 1460744
+5x5x5 rows 35232 40000 hull 48224087 seconds 764.1293963349999 rss 1460744
+5x5x5 rows 36832 40000 hull 50081089 seconds 798.3660886170001 rss 1460744
+5x5x5 rows 38432 40000 hull 53980141 seconds 831.9030054680002 rss 1460744
+COMPLETE {'view': '5x5x5', 'n': 40000, 'd': 125, 'k': 1000, 'q': 2, 'den': 42949672960000, 'old1_upper': 39228630506251, 'old1_lower': 39228626082772, 'old2_upper': 39227923584390, 'old2_lower': 39227919159827, 'legal_lower': 39219465313685, 'ub': 33796269899089, 'ub_value': 0.7868807273704791, 'strict': True, 'price_num': 2519051, 'price_den': 1048576, 'hull_lines': 56128693, 'dense_lines': 1520040000, 'hull_ratio': 0.036925799978947925, 'matrix_float32_sha': '62a839e18844141ad5713200471da8a5c7086566e14b8aedeffdefa7823157e4', 'matrix_promoted_float64_sha': 'c1c286f38e7aa3bfe1bcaf7aa2380b8aa34d39844f4629daca029e24249f381d', 'X_sha': 'abf897b895f53323c43263532e646098b1906ddd923d542a4cc07d2a97c0a3ce', 'seconds': 871.002652273, 'total_seconds': 884.5814343330003, 'rss_kib': 1460744}

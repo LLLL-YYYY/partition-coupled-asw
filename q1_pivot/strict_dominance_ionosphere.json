@@ -1,0 +1,25 @@
+{
+  "name": "ionosphere",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 2,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 260492336336,
+      "cert": 166788993664,
+      "strict_margin": 93703342672,
+      "den": 376883380224
+    },
+    {
+      "k": 2,
+      "q": 43,
+      "scope": "fixed",
+      "reference_lower": 202279637980,
+      "cert": 166788993680,
+      "strict_margin": 35490644300,
+      "den": 376883380224
+    }
+  ],
+  "secs": 0.1505699069999764
+}

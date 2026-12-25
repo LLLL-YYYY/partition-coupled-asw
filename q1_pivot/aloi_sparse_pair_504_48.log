@@ -1,0 +1,4 @@
+14x6x6 0 48 candidates 1 positive 0 elapsed 0.34429645300042466
+14x6x6 16 48 candidates 17 positive 4 elapsed 7.183286435000355
+14x6x6 32 48 candidates 33 positive 7 elapsed 14.68854858900022
+COMPLETE {'view': '14x6x6', 'cap': 48, 'q': 2, 'k': None, 'n': 40000, 'seed': 62052026, 'anchor_count': 48, 'loss': 245344776, 'upper_num': 38673575424640, 'den': 42949672960000, 'upper': 0.9004393458515406, 'original_lower_num': 38673817175972, 'original_upper_num': 38673820769416, 'strict': True, 'seconds': 21.074529923000227}

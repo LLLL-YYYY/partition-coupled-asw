@@ -1,0 +1,71 @@
+{
+  "ecoli": {
+    "url": "https://archive.ics.uci.edu/static/public/39/ecoli.zip",
+    "doi": "https://doi.org/10.24432/C5388M",
+    "archive_sha256": "a6580298b76828674a5197152da7a99f4bd09bc589dbf1142900f1698882ec32",
+    "n": 336,
+    "d": 7,
+    "metric": "euclidean",
+    "files": [
+      "ecoli.data",
+      "ecoli.names"
+    ],
+    "D_sha": "ef12d64c3fa3d03b2153b96095db5e862687e7bf19c7d810553ad0dabab95fa3",
+    "license": "UCI CC BY 4.0"
+  },
+  "sonar": {
+    "url": "https://archive.ics.uci.edu/static/public/151/connectionist+bench+sonar+mines+vs+rocks.zip",
+    "doi": "https://doi.org/10.24432/C5T01Q",
+    "archive_sha256": "088b0b6813fb5ab84736bc2a1e3d6bb886e317520d2f2c04152e2ed65af7a18d",
+    "n": 208,
+    "d": 60,
+    "metric": "euclidean",
+    "files": [
+      "sonar.all-data",
+      "sonar.mines",
+      "sonar.rocks",
+      "Index",
+      "sonar.names"
+    ],
+    "D_sha": "e0ac5a12f4f9aabbc6d31cbba06d706b04874a0db78e4675f2fd32c90a94966e",
+    "license": "UCI CC BY 4.0"
+  },
+  "vehicle": {
+    "url": "https://archive.ics.uci.edu/static/public/149/statlog+vehicle+silhouettes.zip",
+    "doi": "https://doi.org/10.24432/C5HG6N",
+    "archive_sha256": "66ca807d5be5e3403cf035a579e85113880c3019d6cde825670deff05a4a71e0",
+    "n": 846,
+    "d": 18,
+    "metric": "euclidean",
+    "files": [
+      "xah.dat",
+      "xaf.dat",
+      "xaa.dat",
+      "xag.dat",
+      "xai.dat",
+      "xad.dat",
+      "xac.dat",
+      "vehicle.doc",
+      "Index",
+      "xab.dat",
+      "xae.dat"
+    ],
+    "D_sha": "e2c0c895eb6db1fb1a1442de857ef5bb3c3183cf85e97654fe649e1fe8397df6",
+    "license": "UCI CC BY 4.0"
+  },
+  "car": {
+    "url": "https://archive.ics.uci.edu/static/public/19/car+evaluation.zip",
+    "doi": "https://doi.org/10.24432/C5JP48",
+    "archive_sha256": "1559d51dcf327f4f8c71b711ceed7fd95a382fc8d8e1998667f4f23b82860403",
+    "n": 1728,
+    "d": 6,
+    "metric": "hamming",
+    "files": [
+      "car.c45-names",
+      "car.data",
+      "car.names"
+    ],
+    "D_sha": "5a44c0a16d54b5c53849563b5c3eaaa9d0b8c0a50495d0ef289893baff95d227",
+    "license": "UCI CC BY 4.0"
+  }
+}

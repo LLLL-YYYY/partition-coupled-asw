@@ -1,0 +1,32 @@
+{
+  "name": "wine",
+  "n": 178,
+  "q": 53,
+  "D_sha": "8cd058a796d6b4ed867b99ddf6cec52165f0d5e87a6dc8f3676bf59ad3441f1e",
+  "counts": [
+    {
+      "k": 2,
+      "q": 53,
+      "profiles": 37,
+      "ub": 77726105116,
+      "saved": 77726105116,
+      "same": true,
+      "den": 191126044672
+    },
+    {
+      "k": 3,
+      "q": 53,
+      "profiles": 13,
+      "ub": 84572775188,
+      "saved": 84572775188,
+      "same": true,
+      "den": 191126044672
+    }
+  ],
+  "den": 191126044672,
+  "max_ub": 84572775188,
+  "saved_max_ub": 84572775188,
+  "profiles": 50,
+  "secs": 0.062434672999984286,
+  "full_coverage": true
+}

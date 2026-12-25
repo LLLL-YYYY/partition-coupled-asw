@@ -1,0 +1,23 @@
+{
+  "name": "ceramic",
+  "n": 88,
+  "q": 44,
+  "D_sha": "024fe4c7d24628812c6564583a0cda6ba6a76c50ce923e70e589d9034e91a9e0",
+  "counts": [
+    {
+      "k": 2,
+      "q": 44,
+      "profiles": 1,
+      "ub": 38108569736,
+      "saved": 38108569736,
+      "same": true,
+      "den": 94489280512
+    }
+  ],
+  "den": 94489280512,
+  "max_ub": 38108569736,
+  "saved_max_ub": 38108569736,
+  "profiles": 1,
+  "secs": 0.021069392000072185,
+  "full_coverage": true
+}

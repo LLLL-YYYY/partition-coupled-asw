@@ -1,0 +1,25 @@
+{
+  "name": "segment",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 7,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 2295538086508,
+      "cert": 1971512004705,
+      "strict_margin": 324026081803,
+      "den": 2480343613440
+    },
+    {
+      "k": 7,
+      "q": 82,
+      "scope": "fixed",
+      "reference_lower": 1798676510964,
+      "cert": 1487681175061,
+      "strict_margin": 310995335903,
+      "den": 2480343613440
+    }
+  ],
+  "secs": 7.29619556199998
+}

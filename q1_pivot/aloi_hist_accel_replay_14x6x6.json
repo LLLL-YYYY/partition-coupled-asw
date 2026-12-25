@@ -1,0 +1,12 @@
+{
+  "view": "14x6x6",
+  "rows": 40000,
+  "blocks": 625,
+  "bands": 13575751,
+  "integer_upper": 33081713995260,
+  "sampled_rows": 16,
+  "sampled_endpoint_checks": 5434,
+  "strict_original": true,
+  "strict_legal_s2": true,
+  "den": 42949672960000
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "tictactoe",
+    "q": 1,
+    "ref": 0.6609915809235332,
+    "pair": 0.6603786818165962,
+    "pair_strict": true,
+    "triad": 0.6537676350201922,
+    "triad_strict": true,
+    "combined": 0.6537676350201922,
+    "D_sha": "c0329a5e2094be0f93799104230df0a39e91d5ae8d00c7be63ea918d11c2c4de"
+  },
+  {
+    "name": "tictactoe",
+    "q": 2,
+    "ref": 0.6609915809235332,
+    "pair": 0.6603786818165962,
+    "pair_strict": true,
+    "triad": 0.6537676350201922,
+    "triad_strict": true,
+    "combined": 0.6537676350201922,
+    "D_sha": "c0329a5e2094be0f93799104230df0a39e91d5ae8d00c7be63ea918d11c2c4de"
+  },
+  {
+    "name": "votes",
+    "q": 1,
+    "ref": 0.8433163630701174,
+    "pair": 0.7741630245621006,
+    "pair_strict": true,
+    "triad": 0.8049004914239049,
+    "triad_strict": true,
+    "combined": 0.7741630245621006,
+    "D_sha": "c79bc80c2cf44b1a7d30c5159fca4d43027a67aef6909e24a209b0e091ba4988"
+  },
+  {
+    "name": "votes",
+    "q": 2,
+    "ref": 0.8433163630701174,
+    "pair": 0.7741630245621006,
+    "pair_strict": true,
+    "triad": 0.8049004914239049,
+    "triad_strict": true,
+    "combined": 0.7741630245621006,
+    "D_sha": "c79bc80c2cf44b1a7d30c5159fca4d43027a67aef6909e24a209b0e091ba4988"
+  }
+]

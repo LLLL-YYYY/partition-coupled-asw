@@ -1,0 +1,9 @@
+{
+  "view": "5x5x5",
+  "cap": 48,
+  "chosen": 14,
+  "replay_loss": 274854520,
+  "upper_num": 39227648728370,
+  "reference_lower": 39227919161327,
+  "strict": true
+}

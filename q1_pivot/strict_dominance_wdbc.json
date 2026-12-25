@@ -1,0 +1,277 @@
+{
+  "name": "wdbc",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 2,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254670837724,
+      "cert": 171987033300,
+      "strict_margin": 82683804424,
+      "den": 410169376768
+    },
+    {
+      "k": 2,
+      "q": 47,
+      "scope": "fixed",
+      "reference_lower": 186120012263,
+      "cert": 167099406272,
+      "strict_margin": 19020605991,
+      "den": 410169376768
+    },
+    {
+      "k": 3,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254632832796,
+      "cert": 172176072168,
+      "strict_margin": 82456760628,
+      "den": 410169376768
+    },
+    {
+      "k": 3,
+      "q": 31,
+      "scope": "fixed",
+      "reference_lower": 195019610676,
+      "cert": 172100600113,
+      "strict_margin": 22919010563,
+      "den": 410169376768
+    },
+    {
+      "k": 4,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254619601649,
+      "cert": 174537932984,
+      "strict_margin": 80081668665,
+      "den": 410169376768
+    },
+    {
+      "k": 4,
+      "q": 23,
+      "scope": "fixed",
+      "reference_lower": 202058529466,
+      "cert": 174484029912,
+      "strict_margin": 27574499554,
+      "den": 410169376768
+    },
+    {
+      "k": 5,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254610190944,
+      "cert": 176413222506,
+      "strict_margin": 78196968438,
+      "den": 410169376768
+    },
+    {
+      "k": 5,
+      "q": 19,
+      "scope": "fixed",
+      "reference_lower": 206635333833,
+      "cert": 176150685215,
+      "strict_margin": 30484648618,
+      "den": 410169376768
+    },
+    {
+      "k": 6,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254601798155,
+      "cert": 178471572323,
+      "strict_margin": 76130225832,
+      "den": 410169376768
+    },
+    {
+      "k": 6,
+      "q": 15,
+      "scope": "fixed",
+      "reference_lower": 212184626458,
+      "cert": 179366628515,
+      "strict_margin": 32817997943,
+      "den": 410169376768
+    },
+    {
+      "k": 7,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254598577914,
+      "cert": 181968114829,
+      "strict_margin": 72630463085,
+      "den": 410169376768
+    },
+    {
+      "k": 7,
+      "q": 13,
+      "scope": "fixed",
+      "reference_lower": 215483526048,
+      "cert": 182922128289,
+      "strict_margin": 32561397759,
+      "den": 410169376768
+    },
+    {
+      "k": 8,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254597360384,
+      "cert": 185152098569,
+      "strict_margin": 69445261815,
+      "den": 410169376768
+    },
+    {
+      "k": 8,
+      "q": 11,
+      "scope": "fixed",
+      "reference_lower": 219248210273,
+      "cert": 185962961408,
+      "strict_margin": 33285248865,
+      "den": 410169376768
+    },
+    {
+      "k": 9,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254596539245,
+      "cert": 188062449459,
+      "strict_margin": 66534089786,
+      "den": 410169376768
+    },
+    {
+      "k": 9,
+      "q": 10,
+      "scope": "fixed",
+      "reference_lower": 221388041574,
+      "cert": 188620688036,
+      "strict_margin": 32767353538,
+      "den": 410169376768
+    },
+    {
+      "k": 10,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254595827143,
+      "cert": 190783441405,
+      "strict_margin": 63812385738,
+      "den": 410169376768
+    },
+    {
+      "k": 10,
+      "q": 9,
+      "scope": "fixed",
+      "reference_lower": 223712917902,
+      "cert": 190970935820,
+      "strict_margin": 32741982082,
+      "den": 410169376768
+    },
+    {
+      "k": 11,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254595038511,
+      "cert": 193256566336,
+      "strict_margin": 61338472175,
+      "den": 410169376768
+    },
+    {
+      "k": 11,
+      "q": 8,
+      "scope": "fixed",
+      "reference_lower": 226281195889,
+      "cert": 193218550629,
+      "strict_margin": 33062645260,
+      "den": 410169376768
+    },
+    {
+      "k": 12,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254593843055,
+      "cert": 195548776606,
+      "strict_margin": 59045066449,
+      "den": 410169376768
+    },
+    {
+      "k": 12,
+      "q": 7,
+      "scope": "fixed",
+      "reference_lower": 229173766495,
+      "cert": 195308642315,
+      "strict_margin": 33865124180,
+      "den": 410169376768
+    },
+    {
+      "k": 13,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254592874225,
+      "cert": 197644104986,
+      "strict_margin": 56948769239,
+      "den": 410169376768
+    },
+    {
+      "k": 13,
+      "q": 7,
+      "scope": "fixed",
+      "reference_lower": 229173766495,
+      "cert": 197155800452,
+      "strict_margin": 32017966043,
+      "den": 410169376768
+    },
+    {
+      "k": 14,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254592167185,
+      "cert": 199745816123,
+      "strict_margin": 54846351062,
+      "den": 410169376768
+    },
+    {
+      "k": 14,
+      "q": 6,
+      "scope": "fixed",
+      "reference_lower": 232399426749,
+      "cert": 198963609950,
+      "strict_margin": 33435816799,
+      "den": 410169376768
+    },
+    {
+      "k": 15,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 254591694169,
+      "cert": 201631163332,
+      "strict_margin": 52960530837,
+      "den": 410169376768
+    },
+    {
+      "k": 15,
+      "q": 6,
+      "scope": "fixed",
+      "reference_lower": 232399426749,
+      "cert": 200531308886,
+      "strict_margin": 31868117863,
+      "den": 410169376768
+    },
+    {
+      "k": null,
+      "q": 1,
+      "scope": "unpriced_pair",
+      "reference_lower": 254670837724,
+      "cert": 250382551969,
+      "strict_margin": 4288285755,
+      "den": 410169376768
+    },
+    {
+      "k": null,
+      "q": 46,
+      "scope": "unpriced_pair",
+      "reference_lower": 186621855405,
+      "cert": 185678404977,
+      "strict_margin": 943450428,
+      "den": 410169376768
+    }
+  ],
+  "secs": 0.20135747699998774
+}

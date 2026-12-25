@@ -1,0 +1,23 @@
+{
+  "name": "customers",
+  "n": 378,
+  "q": 170,
+  "D_sha": "b1fe295668e8e7f5080280abe1ab47caf9346913c4b403232eb15fdfaa6eccaa",
+  "counts": [
+    {
+      "k": 2,
+      "q": 170,
+      "profiles": 20,
+      "ub": 226344313221,
+      "saved": 226344313221,
+      "same": true,
+      "den": 405874409472
+    }
+  ],
+  "den": 405874409472,
+  "max_ub": 226344313221,
+  "saved_max_ub": 226344313221,
+  "profiles": 20,
+  "secs": 0.2464898279999943,
+  "full_coverage": true
+}

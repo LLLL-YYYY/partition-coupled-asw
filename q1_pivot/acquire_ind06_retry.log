@@ -1,0 +1,6 @@
+ionosphere 4d218ece62756c99659011a13052d06464f13cb2b3d0410ce2aef16de1403860 ['Index', 'ionosphere.data', 'ionosphere.names']
+seeds 5033bd71b24592fa70d9b3cc5be02332dc6d03d0b27e6655e6d553f39afab323 ['seeds_dataset.txt']
+libras 486f22f63919002a991be4042d7c7489a56cbd5f40f2930a24f80744c93e7105 ['movement_libras.data', 'movement_libras.names', 'movement_libras_1.data', 'movement_libras_10.data', 'movement_libras_5.data', 'movement_libras_8.data', 'movement_libras_9.data']
+glass 499c07a17115bf63100bb19cc1fdefad7f464bf5dc2b168930fa2071fd6b6e65 ['Index', 'glass.data', 'glass.names', 'glass.tag']
+segment 41bc174b5a27df2c8644b634cfe52a41d89745432a5a44c9a35848455ce874d7 ['segment.dat', 'segment.doc', 'Index']
+multiple 898a50a7637f1ed5a8cee2493aaa0e7f4d52795c412f59b0969ec7c3046ee7bd ['mfeat-fac', 'mfeat-fou', 'mfeat-kar', 'mfeat-mor', 'mfeat-pix', 'mfeat-zer', 'mfeat.info', 'mfeat.tar']

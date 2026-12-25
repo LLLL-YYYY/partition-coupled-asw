@@ -1,0 +1,25 @@
+{
+  "name": "glass",
+  "all_strict": true,
+  "rows": [
+    {
+      "k": 6,
+      "q": 1,
+      "scope": "fixed",
+      "reference_lower": 183923591595,
+      "cert": 151203900777,
+      "strict_margin": 32719690818,
+      "den": 229780750336
+    },
+    {
+      "k": 6,
+      "q": 8,
+      "scope": "fixed",
+      "reference_lower": 161403288697,
+      "cert": 138829350826,
+      "strict_margin": 22573937871,
+      "den": 229780750336
+    }
+  ],
+  "secs": 0.05829352199998539
+}

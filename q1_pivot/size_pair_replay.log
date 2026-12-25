@@ -1,0 +1,16 @@
+{'name': 'ceramic', 'k': 0, 'q': 1, 'edges': 32, 'upper': 57538938742, 'den': 94489280512, 'value': 0.6089467337482016, 'same': True}
+ceramic unrestricted exit=0
+{'name': 'wine', 'k': 0, 'q': 1, 'edges': 64, 'upper': 121918822001, 'den': 191126044672, 'value': 0.6378974786520089, 'same': True}
+wine unrestricted exit=0
+{'name': 'wdbc', 'k': 0, 'q': 1, 'edges': 128, 'upper': 250382551969, 'den': 410169376768, 'value': 0.6104369710433585, 'same': True}
+wdbc unrestricted exit=0
+{'name': 'customers', 'k': 0, 'q': 1, 'edges': 122, 'upper': 384220025686, 'den': 405874409472, 'value': 0.9466475755045259, 'same': True}
+customers unrestricted exit=0
+{'name': 'heart', 'k': 0, 'q': 1, 'edges': 69, 'upper': 146186954185, 'den': 248034361344, 'value': 0.5893818638388277, 'same': True}
+heart unrestricted exit=0
+{'name': 'dermatology', 'k': 0, 'q': 1, 'edges': 114, 'upper': 325259196642, 'den': 392989507584, 'value': 0.8276536405300263, 'same': True}
+dermatology unrestricted exit=0
+{'name': 'rna', 'k': 0, 'q': 1, 'edges': 255, 'upper': 355855509704, 'den': 860067201024, 'value': 0.4137531454290046, 'same': True}
+rna unrestricted exit=0
+{'name': 'optdigits', 'k': 0, 'q': 1, 'edges': 724, 'upper': 1508468812911, 'den': 2465311227904, 'value': 0.6118776387488793, 'same': True}
+optdigits unrestricted exit=0

@@ -1,0 +1,15 @@
+{
+  "n": 400,
+  "d": 64,
+  "k": 5,
+  "std": 6,
+  "lower": 106823834021,
+  "upper": 106823834903,
+  "den": 429496729600,
+  "lower_value": 0.24871862032683567,
+  "upper_value": 0.24871862238040193,
+  "stream_cert": 0.28372698260238394,
+  "D_sha": "92eb63136949a1a86264ea224429824d3d7e1e88ab057e88648e0e87b9c13acd",
+  "secs": 0.026500086999931227,
+  "kind": "oracle generating label partition; not a trained clustering"
+}

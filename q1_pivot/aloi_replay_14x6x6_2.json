@@ -1,0 +1,38 @@
+[
+  {
+    "k": 0,
+    "q": 1,
+    "edges": 54,
+    "upper": 187763394439,
+    "den": 214748364800,
+    "value": 0.8743414396373556,
+    "same": true,
+    "final_ub": 187763394439,
+    "reference_lower": 188733422475,
+    "strict": true
+  },
+  {
+    "k": 0,
+    "q": 94,
+    "edges": 27,
+    "upper": 149095357692,
+    "den": 214748364800,
+    "value": 0.6942793619446457,
+    "same": true,
+    "final_ub": 144927746255,
+    "reference_lower": 149161448160,
+    "strict": true
+  },
+  {
+    "k": 0,
+    "q": 92,
+    "edges": 28,
+    "upper": 150714024599,
+    "den": 214748364800,
+    "value": 0.7018168671010062,
+    "same": true,
+    "final_ub": 145064015902,
+    "reference_lower": 150786583744,
+    "strict": true
+  }
+]
